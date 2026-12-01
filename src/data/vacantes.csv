@@ -1,0 +1,974 @@
+﻿ID_Fila_Fuente,Periodo,Cod. Escuela,Nomb_Escuela,Cod. Modalidad,Nomb. Modalidad,vacantes_ofertadas_fuente,variacion_planificacion_simulada,vacantes_planificadas_simuladas,origen_dato
+20261_R0001,2026-1,11,MEDICINA HUMANA,A,EDUCACION BBRR,55,3,52,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0002,2026-1,11,MEDICINA HUMANA,B,CENTRO PREUNIVERSITARIO,7,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0003,2026-1,12,OBSTETRICIA,A,EDUCACION BBRR,44,-7,51,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0004,2026-1,12,OBSTETRICIA,B,CENTRO PREUNIVERSITARIO,5,-7,12,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0005,2026-1,13,ENFERMERIA,A,EDUCACION BBRR,46,8,38,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0006,2026-1,13,ENFERMERIA,B,CENTRO PREUNIVERSITARIO,6,2,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0007,2026-1,141,TEC. MED. LAB. CLIN. Y ANAT. PATOLOGICA,A,EDUCACION BBRR,17,12,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0008,2026-1,141,TEC. MED. LAB. CLIN. Y ANAT. PATOLOGICA,B,CENTRO PREUNIVERSITARIO,2,-8,10,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0009,2026-1,142,TEC. MED. TERAPIA FISICA Y REHABILITACION,A,EDUCACION BBRR,17,0,17,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0010,2026-1,142,TEC. MED. TERAPIA FISICA Y REHABILITACION,B,CENTRO PREUNIVERSITARIO,2,-6,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0011,2026-1,143,TEC. MED. RADIOLOGIA,A,EDUCACION BBRR,17,-5,22,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0012,2026-1,143,TEC. MED. RADIOLOGIA,B,CENTRO PREUNIVERSITARIO,2,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0013,2026-1,144,TEC. MED. TERAPIA OCUPACIONAL,A,EDUCACION BBRR,17,-7,24,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0014,2026-1,144,TEC. MED. TERAPIA OCUPACIONAL,B,CENTRO PREUNIVERSITARIO,2,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0015,2026-1,15,NUTRICION,A,EDUCACION BBRR,24,9,15,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0016,2026-1,15,NUTRICION,B,CENTRO PREUNIVERSITARIO,3,5,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0017,2026-1,22,DERECHO,A,EDUCACION BBRR,135,7,128,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0018,2026-1,22,DERECHO,B,CENTRO PREUNIVERSITARIO,19,6,13,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0019,2026-1,23,CIENCIA POLITICA,A,EDUCACION BBRR,40,8,32,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0020,2026-1,23,CIENCIA POLITICA,B,CENTRO PREUNIVERSITARIO,6,5,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0021,2026-1,31,LITERATURA,A,EDUCACION BBRR,17,6,11,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0022,2026-1,31,LITERATURA,B,CENTRO PREUNIVERSITARIO,2,-7,9,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0023,2026-1,310,"LENGUAS, TRADUCCION E INTERPRETACION",A,EDUCACION BBRR,15,12,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0024,2026-1,310,"LENGUAS, TRADUCCION E INTERPRETACION",B,CENTRO PREUNIVERSITARIO,2,-7,9,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0025,2026-1,33,FILOSOFIA,A,EDUCACION BBRR,17,1,16,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0026,2026-1,33,FILOSOFIA,B,CENTRO PREUNIVERSITARIO,3,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0027,2026-1,34,LINGUISTICA,A,EDUCACION BBRR,16,4,12,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0028,2026-1,34,LINGUISTICA,B,CENTRO PREUNIVERSITARIO,2,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0029,2026-1,35,COMUNICACION SOCIAL,A,EDUCACION BBRR,18,-2,20,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0030,2026-1,35,COMUNICACION SOCIAL,B,CENTRO PREUNIVERSITARIO,1,1,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0031,2026-1,36,ARTE,A,EDUCACION BBRR,17,-5,22,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0032,2026-1,36,ARTE,B,CENTRO PREUNIVERSITARIO,1,1,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0033,2026-1,37,BIBLIOTECOLOGIA Y CIENCIAS DE LA INFORMACION,A,EDUCACION BBRR,15,-7,22,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0034,2026-1,37,BIBLIOTECOLOGIA Y CIENCIAS DE LA INFORMACION,B,CENTRO PREUNIVERSITARIO,2,-8,10,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0035,2026-1,38,DANZA,A,EDUCACION BBRR,6,5,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0036,2026-1,38,DANZA,B,CENTRO PREUNIVERSITARIO,2,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0037,2026-1,39,CONSERVACION Y RESTAURACION,A,EDUCACION BBRR,12,7,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0038,2026-1,39,CONSERVACION Y RESTAURACION,B,CENTRO PREUNIVERSITARIO,2,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0039,2026-1,41,FARMACIA Y BIOQUIMICA,A,EDUCACION BBRR,29,2,27,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0040,2026-1,41,FARMACIA Y BIOQUIMICA,B,CENTRO PREUNIVERSITARIO,4,3,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0041,2026-1,42,CIENCIAS DE LOS ALIMENTOS,A,EDUCACION BBRR,10,-1,11,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0042,2026-1,42,CIENCIAS DE LOS ALIMENTOS,B,CENTRO PREUNIVERSITARIO,1,1,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0043,2026-1,43,TOXICOLOGIA,A,EDUCACION BBRR,11,5,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0044,2026-1,43,TOXICOLOGIA,B,CENTRO PREUNIVERSITARIO,1,-6,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0045,2026-1,51,ODONTOLOGIA,A,EDUCACION BBRR,25,-7,32,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0046,2026-1,51,ODONTOLOGIA,B,CENTRO PREUNIVERSITARIO,2,-1,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0047,2026-1,611,EDUCACION INICIAL,A,EDUCACION BBRR,12,-5,17,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0048,2026-1,611,EDUCACION INICIAL,B,CENTRO PREUNIVERSITARIO,2,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0049,2026-1,612,EDUCACION FISICA,A,EDUCACION BBRR,12,-2,14,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0050,2026-1,612,EDUCACION FISICA,B,CENTRO PREUNIVERSITARIO,2,1,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0051,2026-1,613,EDUCACION SECUNDARIA,A,EDUCACION BBRR,60,-8,68,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0052,2026-1,613,EDUCACION SECUNDARIA,B,CENTRO PREUNIVERSITARIO,8,4,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0053,2026-1,62,EDUCACION PRIMARIA,A,EDUCACION BBRR,55,-6,61,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0054,2026-1,62,EDUCACION PRIMARIA,B,CENTRO PREUNIVERSITARIO,9,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0055,2026-1,71,QUIMICA,A,EDUCACION BBRR,28,5,23,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0056,2026-1,71,QUIMICA,B,CENTRO PREUNIVERSITARIO,4,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0057,2026-1,72,INGENIERIA QUIMICA,A,EDUCACION BBRR,38,1,37,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0058,2026-1,72,INGENIERIA QUIMICA,B,CENTRO PREUNIVERSITARIO,5,0,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0059,2026-1,73,INGENIERIA AGROINDUSTRIAL,A,EDUCACION BBRR,35,6,29,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0060,2026-1,73,INGENIERIA AGROINDUSTRIAL,B,CENTRO PREUNIVERSITARIO,5,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0061,2026-1,74,INGENIERIA DEL AGUA Y TECNOLOGIA AMBIENTAL,A,EDUCACION BBRR,16,11,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0062,2026-1,74,INGENIERIA DEL AGUA Y TECNOLOGIA AMBIENTAL,B,CENTRO PREUNIVERSITARIO,5,-3,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0063,2026-1,81,MEDICINA VETERINARIA,A,EDUCACION BBRR,20,-3,23,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0064,2026-1,81,MEDICINA VETERINARIA,B,CENTRO PREUNIVERSITARIO,3,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0065,2026-1,91,ADMINISTRACION,A,EDUCACION BBRR,83,5,78,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0066,2026-1,91,ADMINISTRACION,B,CENTRO PREUNIVERSITARIO,15,8,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0067,2026-1,911,ADMINISTRACION DE TURISMO,A,EDUCACION BBRR,10,-4,14,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0068,2026-1,912,ADMINISTRACION DE TURISMO,B,CENTRO PREUNIVERSITARIO,10,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0069,2026-1,92,ADMINISTRACION DE NEGOCIOS INTERNACIONALES,A,EDUCACION BBRR,45,12,33,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0070,2026-1,92,ADMINISTRACION DE NEGOCIOS INTERNACIONALES,B,CENTRO PREUNIVERSITARIO,8,5,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0071,2026-1,921,ADMINISTRACION DE LA GASTRONOMIA,A,EDUCACION BBRR,10,-6,16,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0072,2026-1,922,ADMINISTRACION DE LA GASTRONOMIA,B,CENTRO PREUNIVERSITARIO,10,-4,14,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0073,2026-1,93,ADMINISTRACION MARITIMA Y PORTUARIA,A,EDUCACION BBRR,47,5,42,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0074,2026-1,93,ADMINISTRACION MARITIMA Y PORTUARIA,B,CENTRO PREUNIVERSITARIO,6,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0075,2026-1,931,MARKETING,A,EDUCACION BBRR,9,-3,12,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0076,2026-1,932,MARKETING,B,CENTRO PREUNIVERSITARIO,9,-8,17,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0077,2026-1,94,CIENCIAS BIOLOGICAS,A,EDUCACION BBRR,12,-1,13,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0078,2026-1,94,CIENCIAS BIOLOGICAS,B,CENTRO PREUNIVERSITARIO,2,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0079,2026-1,95,GENETICA Y BIOTECNOLOGIA,A,EDUCACION BBRR,11,6,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0080,2026-1,95,GENETICA Y BIOTECNOLOGIA,B,CENTRO PREUNIVERSITARIO,3,5,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0081,2026-1,952,MICROBIOLOGIA Y PARASITOLOGIA,A,EDUCACION BBRR,12,0,12,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0082,2026-1,96,MICROBIOLOGIA Y PARASITOLOGIA,B,CENTRO PREUNIVERSITARIO,12,9,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0083,2026-1,96,CONTABILIDAD,A,EDUCACION BBRR,2,-8,10,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0084,2026-1,101,CONTABILIDAD,B,CENTRO PREUNIVERSITARIO,25,-6,31,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0085,2026-1,101,GESTION TRIBUTARIA,A,EDUCACION BBRR,3,2,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0086,2026-1,102,GESTION TRIBUTARIA,B,CENTRO PREUNIVERSITARIO,21,2,19,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0087,2026-1,102,AUDITORIA EMPRESARIAL Y DEL SECTOR PUBLICO,A,EDUCACION BBRR,2,0,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0088,2026-1,103,AUDITORIA EMPRESARIAL Y DEL SECTOR PUBLICO,B,CENTRO PREUNIVERSITARIO,23,-6,29,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0089,2026-1,103,PRESUPUESTO Y FINANZAS PUBLICAS,A,EDUCACION BBRR,3,-2,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0090,2026-1,111,PRESUPUESTO Y FINANZAS PUBLICAS,B,CENTRO PREUNIVERSITARIO,99,11,88,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0091,2026-1,111,CRIMINALISTICA FINANCIERA FORENSE,A,EDUCACION BBRR,15,-8,23,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0092,2026-1,1111,CRIMINALISTICA FINANCIERA FORENSE,B,CENTRO PREUNIVERSITARIO,20,7,13,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0093,2026-1,1112,ECONOMIA,A,EDUCACION BBRR,20,0,20,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0094,2026-1,112,ECONOMIA,B,CENTRO PREUNIVERSITARIO,35,4,31,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0095,2026-1,112,ECONOMIA PUBLICA,A,EDUCACION BBRR,7,-4,11,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0096,2026-1,1121,ECONOMIA PUBLICA,B,CENTRO PREUNIVERSITARIO,20,-2,22,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0097,2026-1,113,ECONOMIA INTERNACIONAL,A,EDUCACION BBRR,35,9,26,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0098,2026-1,113,ECONOMIA INTERNACIONAL,B,CENTRO PREUNIVERSITARIO,7,-6,13,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0099,2026-1,1131,FISICA,A,EDUCACION BBRR,20,3,17,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0100,2026-1,114,FISICA,B,CENTRO PREUNIVERSITARIO,35,1,34,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0101,2026-1,114,INGENIERIA MECANICA DE FLUIDOS,A,EDUCACION BBRR,7,2,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0102,2026-1,1141,INGENIERIA MECANICA DE FLUIDOS,B,CENTRO PREUNIVERSITARIO,20,10,10,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0103,2026-1,115,MATEMATICA,A,EDUCACION BBRR,40,-2,42,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0104,2026-1,115,MATEMATICA,B,CENTRO PREUNIVERSITARIO,5,5,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0105,2026-1,121,ESTADISTICA,A,EDUCACION BBRR,77,8,69,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0106,2026-1,121,ESTADISTICA,B,CENTRO PREUNIVERSITARIO,10,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0107,2026-1,122,INVESTIGACION OPERATIVA,A,EDUCACION BBRR,64,3,61,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0108,2026-1,122,INVESTIGACION OPERATIVA,B,CENTRO PREUNIVERSITARIO,6,-4,10,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0109,2026-1,123,COMPUTACION CIENTIFICA,A,EDUCACION BBRR,68,1,67,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0110,2026-1,123,COMPUTACION CIENTIFICA,B,CENTRO PREUNIVERSITARIO,9,2,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0111,2026-1,131,HISTORIA,A,EDUCACION BBRR,35,-4,39,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0112,2026-1,131,HISTORIA,B,CENTRO PREUNIVERSITARIO,4,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0113,2026-1,132,SOCIOLOGIA,A,EDUCACION BBRR,30,4,26,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0114,2026-1,132,SOCIOLOGIA,B,CENTRO PREUNIVERSITARIO,5,-2,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0115,2026-1,141,ANTROPOLOGIA,A,EDUCACION BBRR,49,-5,54,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0116,2026-1,141,ANTROPOLOGIA,B,CENTRO PREUNIVERSITARIO,6,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0117,2026-1,142,ARQUEOLOGIA,A,EDUCACION BBRR,47,-7,54,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0118,2026-1,142,ARQUEOLOGIA,B,CENTRO PREUNIVERSITARIO,6,-6,12,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0119,2026-1,144,TRABAJO SOCIAL,A,EDUCACION BBRR,49,1,48,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0120,2026-1,144,TRABAJO SOCIAL,B,CENTRO PREUNIVERSITARIO,6,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0121,2026-1,145,GEOGRAFIA,A,EDUCACION BBRR,48,-8,56,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0122,2026-1,145,GEOGRAFIA,B,CENTRO PREUNIVERSITARIO,6,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0123,2026-1,151,INGENIERIA GEOLOGICA,A,EDUCACION BBRR,15,-2,17,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0124,2026-1,151,INGENIERIA GEOLOGICA,B,CENTRO PREUNIVERSITARIO,2,5,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0125,2026-1,152,INGENIERIA GEOGRAFICA,A,EDUCACION BBRR,22,-4,26,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0126,2026-1,152,INGENIERIA GEOGRAFICA,B,CENTRO PREUNIVERSITARIO,2,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0127,2026-1,153,INGENIERIA DE MINAS,A,EDUCACION BBRR,23,8,15,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0128,2026-1,153,INGENIERIA DE MINAS,B,CENTRO PREUNIVERSITARIO,3,2,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0129,2026-1,154,INGENIERIA METALURGICA,A,EDUCACION BBRR,23,-3,26,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0130,2026-1,154,INGENIERIA METALURGICA,B,CENTRO PREUNIVERSITARIO,3,-7,10,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0131,2026-1,155,INGENIERIA CIVIL,A,EDUCACION BBRR,35,6,29,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0132,2026-1,155,INGENIERIA CIVIL,B,CENTRO PREUNIVERSITARIO,5,4,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0133,2026-1,157,INGENIERIA AMBIENTAL,A,EDUCACION BBRR,35,2,33,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0134,2026-1,157,INGENIERIA AMBIENTAL,B,CENTRO PREUNIVERSITARIO,1,1,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0135,2026-1,162,ARQUITECTURA Y URBANISMO,A,EDUCACION BBRR,21,-7,28,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0136,2026-1,162,ARQUITECTURA Y URBANISMO,B,CENTRO PREUNIVERSITARIO,2,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0137,2026-1,163,INGENIERIA INDUSTRIAL,A,EDUCACION BBRR,25,-6,31,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0138,2026-1,163,INGENIERIA INDUSTRIAL,B,CENTRO PREUNIVERSITARIO,3,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0139,2026-1,165,INGENIERIA TEXTIL Y CONFECCIONES,A,EDUCACION BBRR,15,-3,18,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0140,2026-1,165,INGENIERIA TEXTIL Y CONFECCIONES,B,CENTRO PREUNIVERSITARIO,2,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0141,2026-1,166,INGENIERIA DE SEGURIDAD Y SALUD EN EL TRABAJO,A,EDUCACION BBRR,15,-3,18,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0142,2026-1,166,INGENIERIA DE SEGURIDAD Y SALUD EN EL TRABAJO,B,CENTRO PREUNIVERSITARIO,2,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0143,2026-1,167,INGENIERIA LOGISTICA,A,EDUCACION BBRR,27,11,16,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0144,2026-1,167,INGENIERIA LOGISTICA,B,CENTRO PREUNIVERSITARIO,3,-4,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0145,2026-1,168,PSICOLOGIA,A,EDUCACION BBRR,15,11,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0146,2026-1,168,PSICOLOGIA,B,CENTRO PREUNIVERSITARIO,2,1,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0147,2026-1,169,PSICOLOGIA ORGANIZACIONAL Y DEL TRABAJO,A,EDUCACION BBRR,20,-5,25,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0148,2026-1,169,PSICOLOGIA ORGANIZACIONAL Y DEL TRABAJO,B,CENTRO PREUNIVERSITARIO,2,-4,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0149,2026-1,171,INGENIERIA ELECTRONICA,A,EDUCACION BBRR,73,6,67,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0150,2026-1,171,INGENIERIA ELECTRONICA,B,CENTRO PREUNIVERSITARIO,10,-6,16,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0151,2026-1,172,INGENIERIA ELECTRICA,A,EDUCACION BBRR,26,-4,30,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0152,2026-1,172,INGENIERIA ELECTRICA,B,CENTRO PREUNIVERSITARIO,3,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0153,2026-1,173,INGENIERIA DE TELECOMUNICACIONES,A,EDUCACION BBRR,18,11,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0154,2026-1,173,INGENIERIA DE TELECOMUNICACIONES,B,CENTRO PREUNIVERSITARIO,2,-5,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0155,2026-1,174,INGENIERIA BIOMEDICA,A,EDUCACION BBRR,26,4,22,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0156,2026-1,174,INGENIERIA BIOMEDICA,B,CENTRO PREUNIVERSITARIO,3,-7,10,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0157,2026-1,181,INGENIERIA MECATRONICA,A,EDUCACION BBRR,48,-2,50,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0158,2026-1,181,INGENIERIA MECATRONICA,B,CENTRO PREUNIVERSITARIO,7,2,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0159,2026-1,182,INGENIERIA NUCLEAR,A,EDUCACION BBRR,21,3,18,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0160,2026-1,182,INGENIERIA NUCLEAR,B,CENTRO PREUNIVERSITARIO,4,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0161,2026-1,191,INGENIERIA DE SISTEMAS,A,EDUCACION BBRR,45,1,44,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0162,2026-1,191,INGENIERIA DE SISTEMAS,B,CENTRO PREUNIVERSITARIO,7,3,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0163,2026-1,192,INGENIERIA DE SOFTWARE,A,EDUCACION BBRR,20,6,14,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0164,2026-1,192,INGENIERIA DE SOFTWARE,B,CENTRO PREUNIVERSITARIO,3,5,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0165,2026-1,193,CIENCIA DE LA COMPUTACION,A,EDUCACION BBRR,30,0,30,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0166,2026-1,193,CIENCIA DE LA COMPUTACION,B,CENTRO PREUNIVERSITARIO,3,-4,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0167,2026-1,194,INGENIERÍA BIOMÉDICA,A,EDUCACIÓN BBRR,15,3,12,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0168,2026-1,194,INGENIERÍA BIOMÉDICA,B,CENTRO PREUNIVERSITARIO,2,0,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0169,2026-1,195,INGENIERÍA MECATRÓNICA,A,EDUCACIÓN BBRR,20,-6,26,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0170,2026-1,195,INGENIERÍA MECATRÓNICA,B,CENTRO PREUNIVERSITARIO,2,0,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0171,2026-1,196,INGENIERÍA NUCLEAR,A,EDUCACIÓN BBRR,20,4,16,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0172,2026-1,196,INGENIERÍA NUCLEAR,B,CENTRO PREUNIVERSITARIO,2,5,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0173,2026-1,201,INGENIERÍA DE SISTEMAS,A,EDUCACIÓN BBRR,32,-6,38,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0174,2026-1,201,INGENIERÍA DE SISTEMAS,B,CENTRO PREUNIVERSITARIO,4,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0175,2026-1,202,INGENIERÍA DE SOFTWARE,A,EDUCACIÓN BBRR,15,1,14,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0176,2026-1,202,INGENIERÍA DE SOFTWARE,B,CENTRO PREUNIVERSITARIO,2,-5,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0177,2026-1,203,CIENCIA DE LA COMPUTACIÓN,A,EDUCACIÓN BBRR,15,-7,22,SINTETICO: escenario didactico; no es planificacion institucional real
+20261_R0178,2026-1,203,CIENCIA DE LA COMPUTACIÓN,B,CENTRO PREUNIVERSITARIO,2,-1,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0001,2026-2,11,MEDICINA HUMANA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),87,0,87,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0002,2026-2,11,MEDICINA HUMANA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,13,-6,19,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0003,2026-2,11,MEDICINA HUMANA,D,TRASLADO INTERNO,2,-6,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0004,2026-2,11,MEDICINA HUMANA,E,GRADUADOS O TITULADOS,1,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0005,2026-2,11,MEDICINA HUMANA,F,TRASLADO EXTERNO NACIONAL,1,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0006,2026-2,11,MEDICINA HUMANA,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,1,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0007,2026-2,11,MEDICINA HUMANA,J,VICTIMAS DEL TERRORISMO,1,-5,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0008,2026-2,11,MEDICINA HUMANA,N,PERSONAS CON DISCAPACIDAD,7,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0009,2026-2,12,OBSTETRICIA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),57,1,56,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0010,2026-2,12,OBSTETRICIA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,3,-2,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0011,2026-2,12,OBSTETRICIA,D,TRASLADO INTERNO,0,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0012,2026-2,12,OBSTETRICIA,F,TRASLADO EXTERNO NACIONAL,1,2,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0013,2026-2,12,OBSTETRICIA,J,VICTIMAS DEL TERRORISMO,0,-2,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0014,2026-2,12,OBSTETRICIA,N,PERSONAS CON DISCAPACIDAD,1,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0015,2026-2,13,ENFERMERIA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),61,-5,66,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0016,2026-2,13,ENFERMERIA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,6,5,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0017,2026-2,13,ENFERMERIA,D,TRASLADO INTERNO,0,-4,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0018,2026-2,13,ENFERMERIA,E,GRADUADOS O TITULADOS,1,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0019,2026-2,13,ENFERMERIA,F,TRASLADO EXTERNO NACIONAL,1,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0020,2026-2,13,ENFERMERIA,G,TRASLADO EXTERNO INTERNACIONAL,0,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0021,2026-2,13,ENFERMERIA,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,2,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0022,2026-2,13,ENFERMERIA,J,VICTIMAS DEL TERRORISMO,1,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0023,2026-2,13,ENFERMERIA,N,PERSONAS CON DISCAPACIDAD,5,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0024,2026-2,141,TEC. MED. LAB. CLINICO Y ANATOMIA PATOLOGICA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),26,0,26,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0025,2026-2,141,TEC. MED. LAB. CLINICO Y ANATOMIA PATOLOGICA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,3,-7,10,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0026,2026-2,141,TEC. MED. LAB. CLINICO Y ANATOMIA PATOLOGICA,D,TRASLADO INTERNO,1,-6,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0027,2026-2,141,TEC. MED. LAB. CLINICO Y ANATOMIA PATOLOGICA,E,GRADUADOS O TITULADOS,1,-3,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0028,2026-2,141,TEC. MED. LAB. CLINICO Y ANATOMIA PATOLOGICA,F,TRASLADO EXTERNO NACIONAL,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0029,2026-2,141,TEC. MED. LAB. CLINICO Y ANATOMIA PATOLOGICA,G,TRASLADO EXTERNO INTERNACIONAL,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0030,2026-2,141,TEC. MED. LAB. CLINICO Y ANATOMIA PATOLOGICA,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,-3,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0031,2026-2,141,TEC. MED. LAB. CLINICO Y ANATOMIA PATOLOGICA,J,VICTIMAS DEL TERRORISMO,0,2,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0032,2026-2,141,TEC. MED. LAB. CLINICO Y ANATOMIA PATOLOGICA,N,PERSONAS CON DISCAPACIDAD,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0033,2026-2,142,TEC. MED. TERAPIA FISICA Y REHABILITACION,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),25,-2,27,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0034,2026-2,142,TEC. MED. TERAPIA FISICA Y REHABILITACION,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,3,0,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0035,2026-2,142,TEC. MED. TERAPIA FISICA Y REHABILITACION,D,TRASLADO INTERNO,0,0,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0036,2026-2,142,TEC. MED. TERAPIA FISICA Y REHABILITACION,E,GRADUADOS O TITULADOS,0,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0037,2026-2,142,TEC. MED. TERAPIA FISICA Y REHABILITACION,F,TRASLADO EXTERNO NACIONAL,1,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0038,2026-2,142,TEC. MED. TERAPIA FISICA Y REHABILITACION,G,TRASLADO EXTERNO INTERNACIONAL,0,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0039,2026-2,142,TEC. MED. TERAPIA FISICA Y REHABILITACION,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,0,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0040,2026-2,142,TEC. MED. TERAPIA FISICA Y REHABILITACION,J,VICTIMAS DEL TERRORISMO,0,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0041,2026-2,142,TEC. MED. TERAPIA FISICA Y REHABILITACION,N,PERSONAS CON DISCAPACIDAD,2,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0042,2026-2,143,TEC. MED. RADIOLOGIA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),30,4,26,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0043,2026-2,143,TEC. MED. RADIOLOGIA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,3,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0044,2026-2,143,TEC. MED. RADIOLOGIA,D,TRASLADO INTERNO,0,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0045,2026-2,143,TEC. MED. RADIOLOGIA,E,GRADUADOS O TITULADOS,0,-5,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0046,2026-2,143,TEC. MED. RADIOLOGIA,F,TRASLADO EXTERNO NACIONAL,0,-2,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0047,2026-2,143,TEC. MED. RADIOLOGIA,G,TRASLADO EXTERNO INTERNACIONAL,0,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0048,2026-2,143,TEC. MED. RADIOLOGIA,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0049,2026-2,143,TEC. MED. RADIOLOGIA,J,VICTIMAS DEL TERRORISMO,0,-8,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0050,2026-2,143,TEC. MED. RADIOLOGIA,N,PERSONAS CON DISCAPACIDAD,0,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0051,2026-2,144,TEC. MED. TERAPIA OCUPACIONAL,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),31,4,27,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0052,2026-2,144,TEC. MED. TERAPIA OCUPACIONAL,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,1,-7,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0053,2026-2,144,TEC. MED. TERAPIA OCUPACIONAL,D,TRASLADO INTERNO,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0054,2026-2,144,TEC. MED. TERAPIA OCUPACIONAL,E,GRADUADOS O TITULADOS,1,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0055,2026-2,144,TEC. MED. TERAPIA OCUPACIONAL,F,TRASLADO EXTERNO NACIONAL,0,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0056,2026-2,144,TEC. MED. TERAPIA OCUPACIONAL,G,TRASLADO EXTERNO INTERNACIONAL,0,-4,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0057,2026-2,144,TEC. MED. TERAPIA OCUPACIONAL,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0058,2026-2,144,TEC. MED. TERAPIA OCUPACIONAL,J,VICTIMAS DEL TERRORISMO,0,-6,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0059,2026-2,144,TEC. MED. TERAPIA OCUPACIONAL,N,PERSONAS CON DISCAPACIDAD,2,-4,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0060,2026-2,15,NUTRICION,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),31,-3,34,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0061,2026-2,15,NUTRICION,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,4,-2,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0062,2026-2,15,NUTRICION,D,TRASLADO INTERNO,1,-2,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0063,2026-2,15,NUTRICION,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0064,2026-2,15,NUTRICION,J,VICTIMAS DEL TERRORISMO,0,5,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0065,2026-2,15,NUTRICION,N,PERSONAS CON DISCAPACIDAD,3,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0066,2026-2,22,DERECHO,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),140,5,135,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0067,2026-2,22,DERECHO,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,5,-1,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0068,2026-2,22,DERECHO,D,TRASLADO INTERNO,4,1,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0069,2026-2,22,DERECHO,E,GRADUADOS O TITULADOS,4,-3,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0070,2026-2,22,DERECHO,F,TRASLADO EXTERNO NACIONAL,2,1,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0071,2026-2,22,DERECHO,G,TRASLADO EXTERNO INTERNACIONAL,0,5,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0072,2026-2,22,DERECHO,H,DEPORTISTA CALIFICADO,1,-8,9,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0073,2026-2,22,DERECHO,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,1,-4,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0074,2026-2,22,DERECHO,J,VICTIMAS DEL TERRORISMO,1,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0075,2026-2,22,DERECHO,M,COMUNIDADES NATIVAS,3,-5,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0076,2026-2,22,DERECHO,N,PERSONAS CON DISCAPACIDAD,14,-4,18,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0077,2026-2,22,DERECHO,O,PLAN INTEGRAL DE REPARACIONES,1,-6,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0078,2026-2,224,DERECHO - CHILCA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),31,1,30,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0079,2026-2,224,DERECHO - CHILCA,N,PERSONAS CON DISCAPACIDAD,1,-2,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0080,2026-2,225,DERECHO - VILLA RICA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),34,7,27,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0081,2026-2,225,DERECHO - VILLA RICA,M,COMUNIDADES NATIVAS,0,-6,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0082,2026-2,225,DERECHO - VILLA RICA,N,PERSONAS CON DISCAPACIDAD,0,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0083,2026-2,23,CIENCIA POLITICA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),56,-5,61,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0084,2026-2,23,CIENCIA POLITICA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,8,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0085,2026-2,23,CIENCIA POLITICA,D,TRASLADO INTERNO,0,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0086,2026-2,23,CIENCIA POLITICA,E,GRADUADOS O TITULADOS,3,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0087,2026-2,23,CIENCIA POLITICA,F,TRASLADO EXTERNO NACIONAL,2,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0088,2026-2,23,CIENCIA POLITICA,G,TRASLADO EXTERNO INTERNACIONAL,0,-3,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0089,2026-2,23,CIENCIA POLITICA,H,DEPORTISTA CALIFICADO,0,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0090,2026-2,23,CIENCIA POLITICA,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0091,2026-2,23,CIENCIA POLITICA,J,VICTIMAS DEL TERRORISMO,0,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0092,2026-2,23,CIENCIA POLITICA,M,COMUNIDADES NATIVAS,1,-7,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0093,2026-2,23,CIENCIA POLITICA,N,PERSONAS CON DISCAPACIDAD,3,-8,11,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0094,2026-2,23,CIENCIA POLITICA,O,PLAN INTEGRAL DE REPARACIONES,1,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0095,2026-2,31,LITERATURA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),29,7,22,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0096,2026-2,31,LITERATURA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,1,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0097,2026-2,31,LITERATURA,D,TRASLADO INTERNO,0,-2,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0098,2026-2,31,LITERATURA,E,GRADUADOS O TITULADOS,1,-2,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0099,2026-2,31,LITERATURA,F,TRASLADO EXTERNO NACIONAL,0,5,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0100,2026-2,31,LITERATURA,G,TRASLADO EXTERNO INTERNACIONAL,0,-7,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0101,2026-2,31,LITERATURA,H,DEPORTISTA CALIFICADO,0,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0102,2026-2,31,LITERATURA,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,-8,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0103,2026-2,31,LITERATURA,J,VICTIMAS DEL TERRORISMO,0,-3,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0104,2026-2,31,LITERATURA,M,COMUNIDADES NATIVAS,0,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0105,2026-2,31,LITERATURA,N,PERSONAS CON DISCAPACIDAD,1,-3,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0106,2026-2,310,"LENGUAS, TRADUCCION E INTERPRETACION",A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),29,8,21,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0107,2026-2,310,"LENGUAS, TRADUCCION E INTERPRETACION",C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,4,-2,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0108,2026-2,310,"LENGUAS, TRADUCCION E INTERPRETACION",E,GRADUADOS O TITULADOS,1,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0109,2026-2,310,"LENGUAS, TRADUCCION E INTERPRETACION",M,COMUNIDADES NATIVAS,2,-1,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0110,2026-2,310,"LENGUAS, TRADUCCION E INTERPRETACION",N,PERSONAS CON DISCAPACIDAD,2,-1,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0111,2026-2,33,FILOSOFIA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),28,2,26,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0112,2026-2,33,FILOSOFIA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,0,0,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0113,2026-2,33,FILOSOFIA,D,TRASLADO INTERNO,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0114,2026-2,33,FILOSOFIA,E,GRADUADOS O TITULADOS,1,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0115,2026-2,33,FILOSOFIA,F,TRASLADO EXTERNO NACIONAL,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0116,2026-2,33,FILOSOFIA,H,DEPORTISTA CALIFICADO,0,-8,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0117,2026-2,33,FILOSOFIA,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,-1,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0118,2026-2,33,FILOSOFIA,J,VICTIMAS DEL TERRORISMO,0,-6,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0119,2026-2,33,FILOSOFIA,M,COMUNIDADES NATIVAS,0,-7,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0120,2026-2,33,FILOSOFIA,N,PERSONAS CON DISCAPACIDAD,0,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0121,2026-2,34,LINGUISTICA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),29,3,26,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0122,2026-2,34,LINGUISTICA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,1,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0123,2026-2,34,LINGUISTICA,D,TRASLADO INTERNO,0,1,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0124,2026-2,34,LINGUISTICA,E,GRADUADOS O TITULADOS,0,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0125,2026-2,34,LINGUISTICA,F,TRASLADO EXTERNO NACIONAL,0,-7,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0126,2026-2,34,LINGUISTICA,G,TRASLADO EXTERNO INTERNACIONAL,0,-1,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0127,2026-2,34,LINGUISTICA,J,VICTIMAS DEL TERRORISMO,0,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0128,2026-2,34,LINGUISTICA,M,COMUNIDADES NATIVAS,0,-2,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0129,2026-2,34,LINGUISTICA,N,PERSONAS CON DISCAPACIDAD,1,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0130,2026-2,34,LINGUISTICA,O,PLAN INTEGRAL DE REPARACIONES,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0131,2026-2,35,COMUNICACION SOCIAL,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),32,-2,34,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0132,2026-2,35,COMUNICACION SOCIAL,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,2,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0133,2026-2,35,COMUNICACION SOCIAL,D,TRASLADO INTERNO,1,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0134,2026-2,35,COMUNICACION SOCIAL,E,GRADUADOS O TITULADOS,0,-2,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0135,2026-2,35,COMUNICACION SOCIAL,F,TRASLADO EXTERNO NACIONAL,1,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0136,2026-2,35,COMUNICACION SOCIAL,G,TRASLADO EXTERNO INTERNACIONAL,1,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0137,2026-2,35,COMUNICACION SOCIAL,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,-6,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0138,2026-2,35,COMUNICACION SOCIAL,J,VICTIMAS DEL TERRORISMO,0,-6,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0139,2026-2,35,COMUNICACION SOCIAL,M,COMUNIDADES NATIVAS,0,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0140,2026-2,35,COMUNICACION SOCIAL,N,PERSONAS CON DISCAPACIDAD,2,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0141,2026-2,36,ARTE,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),28,-7,35,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0142,2026-2,36,ARTE,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,1,-6,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0143,2026-2,36,ARTE,D,TRASLADO INTERNO,0,-4,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0144,2026-2,36,ARTE,E,GRADUADOS O TITULADOS,0,5,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0145,2026-2,36,ARTE,G,TRASLADO EXTERNO INTERNACIONAL,0,-7,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0146,2026-2,36,ARTE,J,VICTIMAS DEL TERRORISMO,0,1,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0147,2026-2,36,ARTE,M,COMUNIDADES NATIVAS,0,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0148,2026-2,36,ARTE,N,PERSONAS CON DISCAPACIDAD,1,-1,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0149,2026-2,37,BIBLIOTECOLOGIA Y CIENCIAS DE LA INFORMACION,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),27,3,24,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0150,2026-2,37,BIBLIOTECOLOGIA Y CIENCIAS DE LA INFORMACION,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,2,-1,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0151,2026-2,37,BIBLIOTECOLOGIA Y CIENCIAS DE LA INFORMACION,D,TRASLADO INTERNO,3,-5,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0152,2026-2,37,BIBLIOTECOLOGIA Y CIENCIAS DE LA INFORMACION,E,GRADUADOS O TITULADOS,3,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0153,2026-2,37,BIBLIOTECOLOGIA Y CIENCIAS DE LA INFORMACION,F,TRASLADO EXTERNO NACIONAL,0,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0154,2026-2,37,BIBLIOTECOLOGIA Y CIENCIAS DE LA INFORMACION,N,PERSONAS CON DISCAPACIDAD,0,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0155,2026-2,38,DANZA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),9,7,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0156,2026-2,38,DANZA,E,GRADUADOS O TITULADOS,0,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0157,2026-2,38,DANZA,N,PERSONAS CON DISCAPACIDAD,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0158,2026-2,39,CONSERVACION Y RESTAURACION,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),28,12,16,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0159,2026-2,39,CONSERVACION Y RESTAURACION,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,0,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0160,2026-2,39,CONSERVACION Y RESTAURACION,D,TRASLADO INTERNO,0,-6,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0161,2026-2,39,CONSERVACION Y RESTAURACION,E,GRADUADOS O TITULADOS,2,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0162,2026-2,39,CONSERVACION Y RESTAURACION,F,TRASLADO EXTERNO NACIONAL,0,5,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0163,2026-2,39,CONSERVACION Y RESTAURACION,G,TRASLADO EXTERNO INTERNACIONAL,0,2,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0164,2026-2,39,CONSERVACION Y RESTAURACION,J,VICTIMAS DEL TERRORISMO,0,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0165,2026-2,39,CONSERVACION Y RESTAURACION,M,COMUNIDADES NATIVAS,0,2,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0166,2026-2,39,CONSERVACION Y RESTAURACION,N,PERSONAS CON DISCAPACIDAD,1,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0167,2026-2,41,FARMACIA Y BIOQUIMICA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),34,0,34,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0168,2026-2,41,FARMACIA Y BIOQUIMICA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,2,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0169,2026-2,41,FARMACIA Y BIOQUIMICA,D,TRASLADO INTERNO,1,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0170,2026-2,41,FARMACIA Y BIOQUIMICA,E,GRADUADOS O TITULADOS,1,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0171,2026-2,41,FARMACIA Y BIOQUIMICA,F,TRASLADO EXTERNO NACIONAL,2,2,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0172,2026-2,41,FARMACIA Y BIOQUIMICA,G,TRASLADO EXTERNO INTERNACIONAL,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0173,2026-2,41,FARMACIA Y BIOQUIMICA,N,PERSONAS CON DISCAPACIDAD,3,-8,11,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0174,2026-2,42,CIENCIAS DE LOS ALIMENTOS,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),21,-6,27,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0175,2026-2,42,CIENCIAS DE LOS ALIMENTOS,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,2,0,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0176,2026-2,42,CIENCIAS DE LOS ALIMENTOS,D,TRASLADO INTERNO,0,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0177,2026-2,42,CIENCIAS DE LOS ALIMENTOS,E,GRADUADOS O TITULADOS,0,-8,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0178,2026-2,42,CIENCIAS DE LOS ALIMENTOS,F,TRASLADO EXTERNO NACIONAL,0,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0179,2026-2,42,CIENCIAS DE LOS ALIMENTOS,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,2,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0180,2026-2,42,CIENCIAS DE LOS ALIMENTOS,J,VICTIMAS DEL TERRORISMO,0,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0181,2026-2,42,CIENCIAS DE LOS ALIMENTOS,N,PERSONAS CON DISCAPACIDAD,0,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0182,2026-2,42,CIENCIAS DE LOS ALIMENTOS,O,PLAN INTEGRAL DE REPARACIONES,1,-6,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0183,2026-2,43,TOXICOLOGIA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),20,2,18,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0184,2026-2,43,TOXICOLOGIA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,0,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0185,2026-2,43,TOXICOLOGIA,N,PERSONAS CON DISCAPACIDAD,0,-1,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0186,2026-2,43,TOXICOLOGIA,O,PLAN INTEGRAL DE REPARACIONES,1,2,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0187,2026-2,51,ODONTOLOGIA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),29,-1,30,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0188,2026-2,51,ODONTOLOGIA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,3,2,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0189,2026-2,51,ODONTOLOGIA,D,TRASLADO INTERNO,1,-6,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0190,2026-2,51,ODONTOLOGIA,E,GRADUADOS O TITULADOS,1,5,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0191,2026-2,51,ODONTOLOGIA,F,TRASLADO EXTERNO NACIONAL,1,-5,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0192,2026-2,51,ODONTOLOGIA,G,TRASLADO EXTERNO INTERNACIONAL,0,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0193,2026-2,51,ODONTOLOGIA,H,DEPORTISTA CALIFICADO,0,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0194,2026-2,51,ODONTOLOGIA,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,1,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0195,2026-2,51,ODONTOLOGIA,M,COMUNIDADES NATIVAS,1,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0196,2026-2,51,ODONTOLOGIA,N,PERSONAS CON DISCAPACIDAD,1,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0197,2026-2,51,ODONTOLOGIA,O,PLAN INTEGRAL DE REPARACIONES,1,-4,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0198,2026-2,611,EDUCACION INICIAL,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),18,-8,26,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0199,2026-2,611,EDUCACION INICIAL,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,2,2,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0200,2026-2,611,EDUCACION INICIAL,D,TRASLADO INTERNO,1,2,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0201,2026-2,611,EDUCACION INICIAL,F,TRASLADO EXTERNO NACIONAL,1,-8,9,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0202,2026-2,611,EDUCACION INICIAL,H,DEPORTISTA CALIFICADO,0,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0203,2026-2,611,EDUCACION INICIAL,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0204,2026-2,611,EDUCACION INICIAL,J,VICTIMAS DEL TERRORISMO,0,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0205,2026-2,611,EDUCACION INICIAL,M,COMUNIDADES NATIVAS,0,-3,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0206,2026-2,611,EDUCACION INICIAL,N,PERSONAS CON DISCAPACIDAD,0,-4,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0207,2026-2,611,EDUCACION INICIAL,O,PLAN INTEGRAL DE REPARACIONES,2,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0208,2026-2,612,EDUCACION PRIMARIA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),20,10,10,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0209,2026-2,612,EDUCACION PRIMARIA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,2,-7,9,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0210,2026-2,612,EDUCACION PRIMARIA,D,TRASLADO INTERNO,0,-1,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0211,2026-2,612,EDUCACION PRIMARIA,F,TRASLADO EXTERNO NACIONAL,0,1,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0212,2026-2,612,EDUCACION PRIMARIA,H,DEPORTISTA CALIFICADO,1,-8,9,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0213,2026-2,612,EDUCACION PRIMARIA,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0214,2026-2,612,EDUCACION PRIMARIA,J,VICTIMAS DEL TERRORISMO,0,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0215,2026-2,612,EDUCACION PRIMARIA,M,COMUNIDADES NATIVAS,1,-4,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0216,2026-2,612,EDUCACION PRIMARIA,N,PERSONAS CON DISCAPACIDAD,0,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0217,2026-2,612,EDUCACION PRIMARIA,O,PLAN INTEGRAL DE REPARACIONES,2,-8,10,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0218,2026-2,613,EDUCACION SECUNDARIA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),76,-6,82,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0219,2026-2,613,EDUCACION SECUNDARIA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,4,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0220,2026-2,613,EDUCACION SECUNDARIA,D,TRASLADO INTERNO,2,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0221,2026-2,613,EDUCACION SECUNDARIA,E,GRADUADOS O TITULADOS,2,-1,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0222,2026-2,613,EDUCACION SECUNDARIA,F,TRASLADO EXTERNO NACIONAL,0,2,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0223,2026-2,613,EDUCACION SECUNDARIA,H,DEPORTISTA CALIFICADO,0,-8,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0224,2026-2,613,EDUCACION SECUNDARIA,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0225,2026-2,613,EDUCACION SECUNDARIA,J,VICTIMAS DEL TERRORISMO,0,2,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0226,2026-2,613,EDUCACION SECUNDARIA,M,COMUNIDADES NATIVAS,1,-3,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0227,2026-2,613,EDUCACION SECUNDARIA,N,PERSONAS CON DISCAPACIDAD,1,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0228,2026-2,613,EDUCACION SECUNDARIA,O,PLAN INTEGRAL DE REPARACIONES,1,2,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0229,2026-2,62,EDUCACION FISICA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),95,-4,99,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0230,2026-2,62,EDUCACION FISICA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,1,-2,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0231,2026-2,62,EDUCACION FISICA,D,TRASLADO INTERNO,2,-2,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0232,2026-2,62,EDUCACION FISICA,E,GRADUADOS O TITULADOS,1,1,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0233,2026-2,62,EDUCACION FISICA,F,TRASLADO EXTERNO NACIONAL,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0234,2026-2,62,EDUCACION FISICA,H,DEPORTISTA CALIFICADO,2,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0235,2026-2,62,EDUCACION FISICA,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,2,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0236,2026-2,62,EDUCACION FISICA,J,VICTIMAS DEL TERRORISMO,0,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0237,2026-2,62,EDUCACION FISICA,M,COMUNIDADES NATIVAS,2,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0238,2026-2,62,EDUCACION FISICA,N,PERSONAS CON DISCAPACIDAD,1,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0239,2026-2,623,EDUCACION FISICA - OYON,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),22,-2,24,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0240,2026-2,623,EDUCACION FISICA - OYON,M,COMUNIDADES NATIVAS,0,-3,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0241,2026-2,623,EDUCACION FISICA - OYON,N,PERSONAS CON DISCAPACIDAD,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0242,2026-2,71,QUIMICA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),61,-6,67,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0243,2026-2,71,QUIMICA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,2,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0244,2026-2,71,QUIMICA,D,TRASLADO INTERNO,0,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0245,2026-2,71,QUIMICA,F,TRASLADO EXTERNO NACIONAL,0,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0246,2026-2,71,QUIMICA,J,VICTIMAS DEL TERRORISMO,0,-5,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0247,2026-2,71,QUIMICA,M,COMUNIDADES NATIVAS,0,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0248,2026-2,71,QUIMICA,N,PERSONAS CON DISCAPACIDAD,0,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0249,2026-2,71,QUIMICA,O,PLAN INTEGRAL DE REPARACIONES,1,2,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0250,2026-2,72,INGENIERIA QUIMICA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),60,4,56,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0251,2026-2,72,INGENIERIA QUIMICA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,4,2,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0252,2026-2,72,INGENIERIA QUIMICA,D,TRASLADO INTERNO,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0253,2026-2,72,INGENIERIA QUIMICA,E,GRADUADOS O TITULADOS,0,1,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0254,2026-2,72,INGENIERIA QUIMICA,F,TRASLADO EXTERNO NACIONAL,2,-4,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0255,2026-2,72,INGENIERIA QUIMICA,G,TRASLADO EXTERNO INTERNACIONAL,0,0,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0256,2026-2,72,INGENIERIA QUIMICA,H,DEPORTISTA CALIFICADO,0,-2,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0257,2026-2,72,INGENIERIA QUIMICA,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,-5,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0258,2026-2,72,INGENIERIA QUIMICA,J,VICTIMAS DEL TERRORISMO,1,0,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0259,2026-2,72,INGENIERIA QUIMICA,M,COMUNIDADES NATIVAS,1,-6,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0260,2026-2,72,INGENIERIA QUIMICA,N,PERSONAS CON DISCAPACIDAD,0,0,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0261,2026-2,72,INGENIERIA QUIMICA,O,PLAN INTEGRAL DE REPARACIONES,1,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0262,2026-2,73,INGENIERIA AGROINDUSTRIAL,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),54,12,42,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0263,2026-2,73,INGENIERIA AGROINDUSTRIAL,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,5,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0264,2026-2,73,INGENIERIA AGROINDUSTRIAL,D,TRASLADO INTERNO,0,-6,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0265,2026-2,73,INGENIERIA AGROINDUSTRIAL,E,GRADUADOS O TITULADOS,0,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0266,2026-2,73,INGENIERIA AGROINDUSTRIAL,F,TRASLADO EXTERNO NACIONAL,1,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0267,2026-2,73,INGENIERIA AGROINDUSTRIAL,G,TRASLADO EXTERNO INTERNACIONAL,0,1,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0268,2026-2,73,INGENIERIA AGROINDUSTRIAL,H,DEPORTISTA CALIFICADO,1,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0269,2026-2,73,INGENIERIA AGROINDUSTRIAL,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0270,2026-2,73,INGENIERIA AGROINDUSTRIAL,J,VICTIMAS DEL TERRORISMO,0,1,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0271,2026-2,73,INGENIERIA AGROINDUSTRIAL,M,COMUNIDADES NATIVAS,0,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0272,2026-2,73,INGENIERIA AGROINDUSTRIAL,N,PERSONAS CON DISCAPACIDAD,0,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0273,2026-2,73,INGENIERIA AGROINDUSTRIAL,O,PLAN INTEGRAL DE REPARACIONES,2,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0274,2026-2,74,INGENIERIA DEL AGUA Y TECNOLOGIAS DE TRATAMIENTO,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),50,-3,53,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0275,2026-2,74,INGENIERIA DEL AGUA Y TECNOLOGIAS DE TRATAMIENTO,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,1,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0276,2026-2,74,INGENIERIA DEL AGUA Y TECNOLOGIAS DE TRATAMIENTO,E,GRADUADOS O TITULADOS,1,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0277,2026-2,74,INGENIERIA DEL AGUA Y TECNOLOGIAS DE TRATAMIENTO,H,DEPORTISTA CALIFICADO,0,2,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0278,2026-2,74,INGENIERIA DEL AGUA Y TECNOLOGIAS DE TRATAMIENTO,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,1,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0279,2026-2,74,INGENIERIA DEL AGUA Y TECNOLOGIAS DE TRATAMIENTO,J,VICTIMAS DEL TERRORISMO,0,-5,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0280,2026-2,74,INGENIERIA DEL AGUA Y TECNOLOGIAS DE TRATAMIENTO,M,COMUNIDADES NATIVAS,0,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0281,2026-2,74,INGENIERIA DEL AGUA Y TECNOLOGIAS DE TRATAMIENTO,N,PERSONAS CON DISCAPACIDAD,1,-2,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0282,2026-2,74,INGENIERIA DEL AGUA Y TECNOLOGIAS DE TRATAMIENTO,O,PLAN INTEGRAL DE REPARACIONES,0,-5,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0283,2026-2,81,MEDICINA VETERINARIA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),25,-4,29,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0284,2026-2,81,MEDICINA VETERINARIA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,5,2,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0285,2026-2,81,MEDICINA VETERINARIA,D,TRASLADO INTERNO,1,-8,9,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0286,2026-2,81,MEDICINA VETERINARIA,E,GRADUADOS O TITULADOS,1,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0287,2026-2,81,MEDICINA VETERINARIA,F,TRASLADO EXTERNO NACIONAL,1,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0288,2026-2,81,MEDICINA VETERINARIA,G,TRASLADO EXTERNO INTERNACIONAL,0,-2,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0289,2026-2,81,MEDICINA VETERINARIA,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,-2,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0290,2026-2,81,MEDICINA VETERINARIA,N,PERSONAS CON DISCAPACIDAD,1,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0291,2026-2,91,ADMINISTRACION,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),97,5,92,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0292,2026-2,91,ADMINISTRACION,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,5,5,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0293,2026-2,91,ADMINISTRACION,D,TRASLADO INTERNO,2,-3,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0294,2026-2,91,ADMINISTRACION,E,GRADUADOS O TITULADOS,2,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0295,2026-2,91,ADMINISTRACION,F,TRASLADO EXTERNO NACIONAL,2,-2,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0296,2026-2,91,ADMINISTRACION,G,TRASLADO EXTERNO INTERNACIONAL,0,-1,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0297,2026-2,91,ADMINISTRACION,H,DEPORTISTA CALIFICADO,0,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0298,2026-2,91,ADMINISTRACION,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,-7,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0299,2026-2,91,ADMINISTRACION,J,VICTIMAS DEL TERRORISMO,0,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0300,2026-2,91,ADMINISTRACION,M,COMUNIDADES NATIVAS,1,-4,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0301,2026-2,91,ADMINISTRACION,N,PERSONAS CON DISCAPACIDAD,2,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0302,2026-2,91,ADMINISTRACION,O,PLAN INTEGRAL DE REPARACIONES,1,-5,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0303,2026-2,911,ADMINISTRACION - S.J.L,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),32,0,32,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0304,2026-2,911,ADMINISTRACION - S.J.L,N,PERSONAS CON DISCAPACIDAD,0,-3,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0305,2026-2,912,ADMINISTRACION - HUARAL,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),32,2,30,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0306,2026-2,912,ADMINISTRACION - HUARAL,N,PERSONAS CON DISCAPACIDAD,0,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0307,2026-2,914,ADMINISTRACION - CHILCA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),26,12,14,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0308,2026-2,914,ADMINISTRACION - CHILCA,N,PERSONAS CON DISCAPACIDAD,0,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0309,2026-2,915,ADMINISTRACION - VILLA RICA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),28,-7,35,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0310,2026-2,915,ADMINISTRACION - VILLA RICA,M,COMUNIDADES NATIVAS,0,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0311,2026-2,915,ADMINISTRACION - VILLA RICA,N,PERSONAS CON DISCAPACIDAD,0,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0312,2026-2,92,ADMINISTRACION DE TURISMO,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),99,-7,106,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0313,2026-2,92,ADMINISTRACION DE TURISMO,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,3,5,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0314,2026-2,92,ADMINISTRACION DE TURISMO,D,TRASLADO INTERNO,1,-3,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0315,2026-2,92,ADMINISTRACION DE TURISMO,E,GRADUADOS O TITULADOS,1,-3,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0316,2026-2,92,ADMINISTRACION DE TURISMO,F,TRASLADO EXTERNO NACIONAL,0,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0317,2026-2,92,ADMINISTRACION DE TURISMO,G,TRASLADO EXTERNO INTERNACIONAL,0,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0318,2026-2,92,ADMINISTRACION DE TURISMO,J,VICTIMAS DEL TERRORISMO,0,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0319,2026-2,92,ADMINISTRACION DE TURISMO,M,COMUNIDADES NATIVAS,1,1,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0320,2026-2,92,ADMINISTRACION DE TURISMO,N,PERSONAS CON DISCAPACIDAD,0,-8,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0321,2026-2,92,ADMINISTRACION DE TURISMO,O,PLAN INTEGRAL DE REPARACIONES,1,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0322,2026-2,921,ADMINISTRACION DE TURISMO - S.J.L,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),22,-4,26,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0323,2026-2,921,ADMINISTRACION DE TURISMO - S.J.L,N,PERSONAS CON DISCAPACIDAD,0,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0324,2026-2,922,ADMINISTRACION DE TURISMO - HUARAL,N,PERSONAS CON DISCAPACIDAD,0,-1,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0325,2026-2,93,ADMINISTRACION DE NEGOCIOS INTERNACIONALES,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),65,-6,71,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0326,2026-2,93,ADMINISTRACION DE NEGOCIOS INTERNACIONALES,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,3,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0327,2026-2,93,ADMINISTRACION DE NEGOCIOS INTERNACIONALES,D,TRASLADO INTERNO,3,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0328,2026-2,93,ADMINISTRACION DE NEGOCIOS INTERNACIONALES,E,GRADUADOS O TITULADOS,1,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0329,2026-2,93,ADMINISTRACION DE NEGOCIOS INTERNACIONALES,G,TRASLADO EXTERNO INTERNACIONAL,0,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0330,2026-2,93,ADMINISTRACION DE NEGOCIOS INTERNACIONALES,H,DEPORTISTA CALIFICADO,0,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0331,2026-2,93,ADMINISTRACION DE NEGOCIOS INTERNACIONALES,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,1,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0332,2026-2,93,ADMINISTRACION DE NEGOCIOS INTERNACIONALES,J,VICTIMAS DEL TERRORISMO,1,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0333,2026-2,93,ADMINISTRACION DE NEGOCIOS INTERNACIONALES,M,COMUNIDADES NATIVAS,3,1,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0334,2026-2,93,ADMINISTRACION DE NEGOCIOS INTERNACIONALES,N,PERSONAS CON DISCAPACIDAD,1,-5,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0335,2026-2,93,ADMINISTRACION DE NEGOCIOS INTERNACIONALES,O,PLAN INTEGRAL DE REPARACIONES,1,2,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0336,2026-2,931,ADMINISTRACION DE NEGOCIOS INTERNACIONALES - S.J.L,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),27,8,19,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0337,2026-2,931,ADMINISTRACION DE NEGOCIOS INTERNACIONALES - S.J.L,N,PERSONAS CON DISCAPACIDAD,0,1,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0338,2026-2,932,ADMINISTRACION DE NEGOCIOS INTERNACIONALES - HUARAL,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),21,12,9,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0339,2026-2,932,ADMINISTRACION DE NEGOCIOS INTERNACIONALES - HUARAL,N,PERSONAS CON DISCAPACIDAD,0,-1,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0340,2026-2,94,ADMINISTRACION DE LA GASTRONOMIA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),20,5,15,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0341,2026-2,94,ADMINISTRACION DE LA GASTRONOMIA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,1,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0342,2026-2,94,ADMINISTRACION DE LA GASTRONOMIA,D,TRASLADO INTERNO,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0343,2026-2,94,ADMINISTRACION DE LA GASTRONOMIA,E,GRADUADOS O TITULADOS,1,-4,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0344,2026-2,94,ADMINISTRACION DE LA GASTRONOMIA,F,TRASLADO EXTERNO NACIONAL,0,-6,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0345,2026-2,94,ADMINISTRACION DE LA GASTRONOMIA,J,VICTIMAS DEL TERRORISMO,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0346,2026-2,94,ADMINISTRACION DE LA GASTRONOMIA,M,COMUNIDADES NATIVAS,0,-1,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0347,2026-2,94,ADMINISTRACION DE LA GASTRONOMIA,N,PERSONAS CON DISCAPACIDAD,0,-5,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0348,2026-2,94,ADMINISTRACION DE LA GASTRONOMIA,O,PLAN INTEGRAL DE REPARACIONES,1,0,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0349,2026-2,95,ADMINISTRACION MARITIMA Y PORTUARIA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),16,9,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0350,2026-2,95,ADMINISTRACION MARITIMA Y PORTUARIA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,2,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0351,2026-2,95,ADMINISTRACION MARITIMA Y PORTUARIA,D,TRASLADO INTERNO,1,-3,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0352,2026-2,95,ADMINISTRACION MARITIMA Y PORTUARIA,E,GRADUADOS O TITULADOS,0,-6,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0353,2026-2,95,ADMINISTRACION MARITIMA Y PORTUARIA,F,TRASLADO EXTERNO NACIONAL,0,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0354,2026-2,95,ADMINISTRACION MARITIMA Y PORTUARIA,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,-4,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0355,2026-2,95,ADMINISTRACION MARITIMA Y PORTUARIA,M,COMUNIDADES NATIVAS,0,2,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0356,2026-2,95,ADMINISTRACION MARITIMA Y PORTUARIA,N,PERSONAS CON DISCAPACIDAD,0,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0357,2026-2,95,ADMINISTRACION MARITIMA Y PORTUARIA,O,PLAN INTEGRAL DE REPARACIONES,1,-8,9,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0358,2026-2,957,ADMINISTRACION MARITIMA Y PORTUARIA - CHANCAY,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),27,-3,30,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0359,2026-2,957,ADMINISTRACION MARITIMA Y PORTUARIA - CHANCAY,N,PERSONAS CON DISCAPACIDAD,0,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0360,2026-2,96,MARKETING,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),16,-7,23,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0361,2026-2,96,MARKETING,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,4,0,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0362,2026-2,96,MARKETING,D,TRASLADO INTERNO,1,-2,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0363,2026-2,96,MARKETING,E,GRADUADOS O TITULADOS,0,-3,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0364,2026-2,96,MARKETING,F,TRASLADO EXTERNO NACIONAL,0,-4,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0365,2026-2,96,MARKETING,J,VICTIMAS DEL TERRORISMO,0,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0366,2026-2,96,MARKETING,M,COMUNIDADES NATIVAS,1,-4,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0367,2026-2,96,MARKETING,N,PERSONAS CON DISCAPACIDAD,0,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0368,2026-2,96,MARKETING,O,PLAN INTEGRAL DE REPARACIONES,1,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0369,2026-2,101,CIENCIAS BIOLOGICAS,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),45,5,40,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0370,2026-2,101,CIENCIAS BIOLOGICAS,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,3,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0371,2026-2,101,CIENCIAS BIOLOGICAS,D,TRASLADO INTERNO,0,-7,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0372,2026-2,101,CIENCIAS BIOLOGICAS,N,PERSONAS CON DISCAPACIDAD,0,-4,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0373,2026-2,102,GENETICA Y BIOTECNOLOGIA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),42,1,41,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0374,2026-2,102,GENETICA Y BIOTECNOLOGIA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,1,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0375,2026-2,102,GENETICA Y BIOTECNOLOGIA,D,TRASLADO INTERNO,1,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0376,2026-2,102,GENETICA Y BIOTECNOLOGIA,F,TRASLADO EXTERNO NACIONAL,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0377,2026-2,102,GENETICA Y BIOTECNOLOGIA,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0378,2026-2,102,GENETICA Y BIOTECNOLOGIA,N,PERSONAS CON DISCAPACIDAD,1,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0379,2026-2,103,MICROBIOLOGIA Y PARASITOLOGIA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),34,-6,40,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0380,2026-2,103,MICROBIOLOGIA Y PARASITOLOGIA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,1,-4,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0381,2026-2,103,MICROBIOLOGIA Y PARASITOLOGIA,D,TRASLADO INTERNO,0,-1,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0382,2026-2,103,MICROBIOLOGIA Y PARASITOLOGIA,E,GRADUADOS O TITULADOS,1,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0383,2026-2,103,MICROBIOLOGIA Y PARASITOLOGIA,M,COMUNIDADES NATIVAS,1,-1,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0384,2026-2,103,MICROBIOLOGIA Y PARASITOLOGIA,N,PERSONAS CON DISCAPACIDAD,1,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0385,2026-2,103,MICROBIOLOGIA Y PARASITOLOGIA,O,PLAN INTEGRAL DE REPARACIONES,1,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0386,2026-2,111,CONTABILIDAD,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),165,5,160,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0387,2026-2,111,CONTABILIDAD,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,5,-5,10,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0388,2026-2,111,CONTABILIDAD,D,TRASLADO INTERNO,0,-5,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0389,2026-2,111,CONTABILIDAD,E,GRADUADOS O TITULADOS,0,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0390,2026-2,111,CONTABILIDAD,F,TRASLADO EXTERNO NACIONAL,2,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0391,2026-2,111,CONTABILIDAD,G,TRASLADO EXTERNO INTERNACIONAL,0,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0392,2026-2,111,CONTABILIDAD,J,VICTIMAS DEL TERRORISMO,0,-3,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0393,2026-2,111,CONTABILIDAD,N,PERSONAS CON DISCAPACIDAD,0,5,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0394,2026-2,1111,CONTABILIDAD - S.J.L,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),22,1,21,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0395,2026-2,1111,CONTABILIDAD - S.J.L,N,PERSONAS CON DISCAPACIDAD,0,-4,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0396,2026-2,1112,CONTABILIDAD - HUARAL,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),22,9,13,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0397,2026-2,1112,CONTABILIDAD - HUARAL,N,PERSONAS CON DISCAPACIDAD,0,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0398,2026-2,1113,CONTABILIDAD - OYON,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),25,8,17,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0399,2026-2,1113,CONTABILIDAD - OYON,M,COMUNIDADES NATIVAS,0,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0400,2026-2,1113,CONTABILIDAD - OYON,N,PERSONAS CON DISCAPACIDAD,0,0,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0401,2026-2,1114,CONTABILIDAD - CHILCA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),42,3,39,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0402,2026-2,1114,CONTABILIDAD - CHILCA,N,PERSONAS CON DISCAPACIDAD,0,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0403,2026-2,1115,CONTABILIDAD - VILLA RICA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),23,5,18,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0404,2026-2,1115,CONTABILIDAD - VILLA RICA,M,COMUNIDADES NATIVAS,0,0,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0405,2026-2,1115,CONTABILIDAD - VILLA RICA,N,PERSONAS CON DISCAPACIDAD,0,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0406,2026-2,112,GESTION TRIBUTARIA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),60,-6,66,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0407,2026-2,112,GESTION TRIBUTARIA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,5,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0408,2026-2,112,GESTION TRIBUTARIA,D,TRASLADO INTERNO,0,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0409,2026-2,112,GESTION TRIBUTARIA,E,GRADUADOS O TITULADOS,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0410,2026-2,112,GESTION TRIBUTARIA,F,TRASLADO EXTERNO NACIONAL,0,0,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0411,2026-2,112,GESTION TRIBUTARIA,G,TRASLADO EXTERNO INTERNACIONAL,0,-2,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0412,2026-2,112,GESTION TRIBUTARIA,J,VICTIMAS DEL TERRORISMO,0,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0413,2026-2,112,GESTION TRIBUTARIA,N,PERSONAS CON DISCAPACIDAD,1,1,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0414,2026-2,1121,GESTION TRIBUTARIA - S.J.L,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),22,6,16,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0415,2026-2,1121,GESTION TRIBUTARIA - S.J.L,N,PERSONAS CON DISCAPACIDAD,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0416,2026-2,113,AUDITORIA EMPRESARIAL Y DEL SECTOR PUBLICO,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),69,5,64,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0417,2026-2,113,AUDITORIA EMPRESARIAL Y DEL SECTOR PUBLICO,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,2,2,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0418,2026-2,113,AUDITORIA EMPRESARIAL Y DEL SECTOR PUBLICO,D,TRASLADO INTERNO,0,-2,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0419,2026-2,113,AUDITORIA EMPRESARIAL Y DEL SECTOR PUBLICO,E,GRADUADOS O TITULADOS,1,-6,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0420,2026-2,113,AUDITORIA EMPRESARIAL Y DEL SECTOR PUBLICO,F,TRASLADO EXTERNO NACIONAL,0,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0421,2026-2,113,AUDITORIA EMPRESARIAL Y DEL SECTOR PUBLICO,G,TRASLADO EXTERNO INTERNACIONAL,0,-3,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0422,2026-2,113,AUDITORIA EMPRESARIAL Y DEL SECTOR PUBLICO,J,VICTIMAS DEL TERRORISMO,0,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0423,2026-2,113,AUDITORIA EMPRESARIAL Y DEL SECTOR PUBLICO,N,PERSONAS CON DISCAPACIDAD,0,-4,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0424,2026-2,1131,AUDITORIA EMPRESARIAL Y DEL SECTOR PUBLICO - S.J.L,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),22,-3,25,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0425,2026-2,1131,AUDITORIA EMPRESARIAL Y DEL SECTOR PUBLICO - S.J.L,N,PERSONAS CON DISCAPACIDAD,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0426,2026-2,114,PRESUPUESTO Y FINANZAS PUBLICAS,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),55,1,54,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0427,2026-2,114,PRESUPUESTO Y FINANZAS PUBLICAS,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,3,0,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0428,2026-2,114,PRESUPUESTO Y FINANZAS PUBLICAS,N,PERSONAS CON DISCAPACIDAD,0,5,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0429,2026-2,1141,PRESUPUESTO Y FINANZAS PUBLICAS - S.J.L,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),22,-7,29,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0430,2026-2,1141,PRESUPUESTO Y FINANZAS PUBLICAS - S.J.L,N,PERSONAS CON DISCAPACIDAD,0,-4,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0431,2026-2,115,CRIMINALISTICA FINANCIERA FORENSE,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),45,12,33,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0432,2026-2,115,CRIMINALISTICA FINANCIERA FORENSE,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,5,2,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0433,2026-2,115,CRIMINALISTICA FINANCIERA FORENSE,N,PERSONAS CON DISCAPACIDAD,0,0,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0434,2026-2,121,ECONOMIA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),79,-8,87,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0435,2026-2,121,ECONOMIA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,10,-2,12,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0436,2026-2,121,ECONOMIA,E,GRADUADOS O TITULADOS,1,-6,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0437,2026-2,121,ECONOMIA,F,TRASLADO EXTERNO NACIONAL,1,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0438,2026-2,121,ECONOMIA,J,VICTIMAS DEL TERRORISMO,3,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0439,2026-2,121,ECONOMIA,N,PERSONAS CON DISCAPACIDAD,7,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0440,2026-2,122,ECONOMIA PUBLICA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),83,-2,85,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0441,2026-2,122,ECONOMIA PUBLICA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,7,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0442,2026-2,122,ECONOMIA PUBLICA,D,TRASLADO INTERNO,1,-5,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0443,2026-2,122,ECONOMIA PUBLICA,E,GRADUADOS O TITULADOS,1,-8,9,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0444,2026-2,122,ECONOMIA PUBLICA,F,TRASLADO EXTERNO NACIONAL,0,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0445,2026-2,122,ECONOMIA PUBLICA,G,TRASLADO EXTERNO INTERNACIONAL,0,-4,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0446,2026-2,122,ECONOMIA PUBLICA,J,VICTIMAS DEL TERRORISMO,0,-3,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0447,2026-2,122,ECONOMIA PUBLICA,N,PERSONAS CON DISCAPACIDAD,1,5,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0448,2026-2,123,ECONOMIA INTERNACIONAL,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),84,0,84,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0449,2026-2,123,ECONOMIA INTERNACIONAL,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,10,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0450,2026-2,123,ECONOMIA INTERNACIONAL,D,TRASLADO INTERNO,1,0,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0451,2026-2,123,ECONOMIA INTERNACIONAL,E,GRADUADOS O TITULADOS,1,-5,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0452,2026-2,123,ECONOMIA INTERNACIONAL,F,TRASLADO EXTERNO NACIONAL,0,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0453,2026-2,123,ECONOMIA INTERNACIONAL,G,TRASLADO EXTERNO INTERNACIONAL,0,-6,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0454,2026-2,123,ECONOMIA INTERNACIONAL,J,VICTIMAS DEL TERRORISMO,0,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0455,2026-2,123,ECONOMIA INTERNACIONAL,N,PERSONAS CON DISCAPACIDAD,0,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0456,2026-2,131,FISICA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),82,4,78,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0457,2026-2,131,FISICA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,1,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0458,2026-2,131,FISICA,D,TRASLADO INTERNO,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0459,2026-2,131,FISICA,E,GRADUADOS O TITULADOS,2,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0460,2026-2,131,FISICA,F,TRASLADO EXTERNO NACIONAL,0,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0461,2026-2,131,FISICA,G,TRASLADO EXTERNO INTERNACIONAL,0,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0462,2026-2,131,FISICA,H,DEPORTISTA CALIFICADO,0,0,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0463,2026-2,131,FISICA,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0464,2026-2,131,FISICA,J,VICTIMAS DEL TERRORISMO,0,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0465,2026-2,131,FISICA,M,COMUNIDADES NATIVAS,0,1,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0466,2026-2,131,FISICA,N,PERSONAS CON DISCAPACIDAD,0,-6,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0467,2026-2,131,FISICA,O,PLAN INTEGRAL DE REPARACIONES,0,5,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0468,2026-2,132,INGENIERIA MECANICA DE FLUIDOS,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),73,8,65,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0469,2026-2,132,INGENIERIA MECANICA DE FLUIDOS,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,2,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0470,2026-2,132,INGENIERIA MECANICA DE FLUIDOS,D,TRASLADO INTERNO,0,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0471,2026-2,132,INGENIERIA MECANICA DE FLUIDOS,E,GRADUADOS O TITULADOS,1,0,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0472,2026-2,132,INGENIERIA MECANICA DE FLUIDOS,F,TRASLADO EXTERNO NACIONAL,0,0,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0473,2026-2,132,INGENIERIA MECANICA DE FLUIDOS,G,TRASLADO EXTERNO INTERNACIONAL,0,-7,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0474,2026-2,132,INGENIERIA MECANICA DE FLUIDOS,H,DEPORTISTA CALIFICADO,0,-8,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0475,2026-2,132,INGENIERIA MECANICA DE FLUIDOS,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,-6,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0476,2026-2,132,INGENIERIA MECANICA DE FLUIDOS,J,VICTIMAS DEL TERRORISMO,0,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0477,2026-2,132,INGENIERIA MECANICA DE FLUIDOS,M,COMUNIDADES NATIVAS,0,-5,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0478,2026-2,132,INGENIERIA MECANICA DE FLUIDOS,N,PERSONAS CON DISCAPACIDAD,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0479,2026-2,132,INGENIERIA MECANICA DE FLUIDOS,O,PLAN INTEGRAL DE REPARACIONES,0,-8,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0480,2026-2,133,GEOFISICA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),91,-5,96,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0481,2026-2,133,GEOFISICA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,1,-1,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0482,2026-2,133,GEOFISICA,D,TRASLADO INTERNO,0,-2,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0483,2026-2,133,GEOFISICA,E,GRADUADOS O TITULADOS,0,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0484,2026-2,133,GEOFISICA,F,TRASLADO EXTERNO NACIONAL,0,-6,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0485,2026-2,133,GEOFISICA,G,TRASLADO EXTERNO INTERNACIONAL,0,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0486,2026-2,133,GEOFISICA,H,DEPORTISTA CALIFICADO,0,2,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0487,2026-2,133,GEOFISICA,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,-7,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0488,2026-2,133,GEOFISICA,J,VICTIMAS DEL TERRORISMO,0,-4,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0489,2026-2,133,GEOFISICA,M,COMUNIDADES NATIVAS,0,0,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0490,2026-2,133,GEOFISICA,N,PERSONAS CON DISCAPACIDAD,0,2,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0491,2026-2,133,GEOFISICA,O,PLAN INTEGRAL DE REPARACIONES,1,-2,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0492,2026-2,141,MATEMATICA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),52,-1,53,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0493,2026-2,141,MATEMATICA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,0,1,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0494,2026-2,141,MATEMATICA,D,TRASLADO INTERNO,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0495,2026-2,141,MATEMATICA,E,GRADUADOS O TITULADOS,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0496,2026-2,141,MATEMATICA,F,TRASLADO EXTERNO NACIONAL,1,-5,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0497,2026-2,141,MATEMATICA,N,PERSONAS CON DISCAPACIDAD,0,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0498,2026-2,142,ESTADISTICA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),72,3,69,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0499,2026-2,142,ESTADISTICA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,1,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0500,2026-2,142,ESTADISTICA,D,TRASLADO INTERNO,1,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0501,2026-2,142,ESTADISTICA,E,GRADUADOS O TITULADOS,1,0,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0502,2026-2,142,ESTADISTICA,F,TRASLADO EXTERNO NACIONAL,0,-6,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0503,2026-2,142,ESTADISTICA,N,PERSONAS CON DISCAPACIDAD,0,-5,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0504,2026-2,144,INVESTIGACION OPERATIVA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),43,1,42,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0505,2026-2,144,INVESTIGACION OPERATIVA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0506,2026-2,144,INVESTIGACION OPERATIVA,D,TRASLADO INTERNO,0,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0507,2026-2,144,INVESTIGACION OPERATIVA,E,GRADUADOS O TITULADOS,0,-2,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0508,2026-2,144,INVESTIGACION OPERATIVA,N,PERSONAS CON DISCAPACIDAD,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0509,2026-2,1444,INVESTIGACION OPERATIVA - CHILCA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),29,0,29,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0510,2026-2,1444,INVESTIGACION OPERATIVA - CHILCA,N,PERSONAS CON DISCAPACIDAD,0,-3,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0511,2026-2,145,COMPUTACION CIENTIFICA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),49,-7,56,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0512,2026-2,145,COMPUTACION CIENTIFICA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,1,2,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0513,2026-2,145,COMPUTACION CIENTIFICA,D,TRASLADO INTERNO,0,-8,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0514,2026-2,145,COMPUTACION CIENTIFICA,E,GRADUADOS O TITULADOS,1,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0515,2026-2,145,COMPUTACION CIENTIFICA,F,TRASLADO EXTERNO NACIONAL,0,-7,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0516,2026-2,145,COMPUTACION CIENTIFICA,N,PERSONAS CON DISCAPACIDAD,1,-5,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0517,2026-2,151,HISTORIA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),27,8,19,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0518,2026-2,151,HISTORIA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,1,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0519,2026-2,151,HISTORIA,D,TRASLADO INTERNO,0,-7,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0520,2026-2,151,HISTORIA,E,GRADUADOS O TITULADOS,1,-2,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0521,2026-2,151,HISTORIA,F,TRASLADO EXTERNO NACIONAL,1,-4,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0522,2026-2,151,HISTORIA,G,TRASLADO EXTERNO INTERNACIONAL,0,-4,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0523,2026-2,151,HISTORIA,H,DEPORTISTA CALIFICADO,0,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0524,2026-2,151,HISTORIA,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0525,2026-2,151,HISTORIA,J,VICTIMAS DEL TERRORISMO,0,-3,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0526,2026-2,151,HISTORIA,M,COMUNIDADES NATIVAS,0,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0527,2026-2,151,HISTORIA,N,PERSONAS CON DISCAPACIDAD,0,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0528,2026-2,151,HISTORIA,O,PLAN INTEGRAL DE REPARACIONES,0,-3,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0529,2026-2,152,SOCIOLOGIA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),34,-1,35,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0530,2026-2,152,SOCIOLOGIA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,0,-2,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0531,2026-2,152,SOCIOLOGIA,D,TRASLADO INTERNO,0,-8,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0532,2026-2,152,SOCIOLOGIA,E,GRADUADOS O TITULADOS,1,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0533,2026-2,152,SOCIOLOGIA,F,TRASLADO EXTERNO NACIONAL,0,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0534,2026-2,152,SOCIOLOGIA,G,TRASLADO EXTERNO INTERNACIONAL,0,-8,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0535,2026-2,152,SOCIOLOGIA,J,VICTIMAS DEL TERRORISMO,0,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0536,2026-2,152,SOCIOLOGIA,M,COMUNIDADES NATIVAS,2,-8,10,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0537,2026-2,152,SOCIOLOGIA,N,PERSONAS CON DISCAPACIDAD,0,5,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0538,2026-2,152,SOCIOLOGIA,O,PLAN INTEGRAL DE REPARACIONES,1,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0539,2026-2,153,ANTROPOLOGIA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),38,-8,46,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0540,2026-2,153,ANTROPOLOGIA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,0,-2,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0541,2026-2,153,ANTROPOLOGIA,D,TRASLADO INTERNO,1,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0542,2026-2,153,ANTROPOLOGIA,E,GRADUADOS O TITULADOS,1,-7,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0543,2026-2,153,ANTROPOLOGIA,F,TRASLADO EXTERNO NACIONAL,0,-8,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0544,2026-2,153,ANTROPOLOGIA,G,TRASLADO EXTERNO INTERNACIONAL,1,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0545,2026-2,153,ANTROPOLOGIA,H,DEPORTISTA CALIFICADO,0,0,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0546,2026-2,153,ANTROPOLOGIA,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0547,2026-2,153,ANTROPOLOGIA,J,VICTIMAS DEL TERRORISMO,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0548,2026-2,153,ANTROPOLOGIA,M,COMUNIDADES NATIVAS,1,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0549,2026-2,153,ANTROPOLOGIA,N,PERSONAS CON DISCAPACIDAD,1,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0550,2026-2,153,ANTROPOLOGIA,O,PLAN INTEGRAL DE REPARACIONES,0,-8,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0551,2026-2,154,ARQUEOLOGIA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),40,-8,48,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0552,2026-2,154,ARQUEOLOGIA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,2,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0553,2026-2,154,ARQUEOLOGIA,D,TRASLADO INTERNO,0,-2,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0554,2026-2,154,ARQUEOLOGIA,E,GRADUADOS O TITULADOS,1,-3,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0555,2026-2,154,ARQUEOLOGIA,F,TRASLADO EXTERNO NACIONAL,0,2,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0556,2026-2,154,ARQUEOLOGIA,G,TRASLADO EXTERNO INTERNACIONAL,0,-4,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0557,2026-2,154,ARQUEOLOGIA,J,VICTIMAS DEL TERRORISMO,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0558,2026-2,154,ARQUEOLOGIA,M,COMUNIDADES NATIVAS,0,0,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0559,2026-2,154,ARQUEOLOGIA,N,PERSONAS CON DISCAPACIDAD,0,-3,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0560,2026-2,154,ARQUEOLOGIA,O,PLAN INTEGRAL DE REPARACIONES,0,-1,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0561,2026-2,155,TRABAJO SOCIAL,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),46,-8,54,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0562,2026-2,155,TRABAJO SOCIAL,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,3,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0563,2026-2,155,TRABAJO SOCIAL,D,TRASLADO INTERNO,2,-3,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0564,2026-2,155,TRABAJO SOCIAL,E,GRADUADOS O TITULADOS,0,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0565,2026-2,155,TRABAJO SOCIAL,F,TRASLADO EXTERNO NACIONAL,1,0,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0566,2026-2,155,TRABAJO SOCIAL,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,-1,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0567,2026-2,155,TRABAJO SOCIAL,J,VICTIMAS DEL TERRORISMO,1,-4,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0568,2026-2,155,TRABAJO SOCIAL,N,PERSONAS CON DISCAPACIDAD,1,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0569,2026-2,155,TRABAJO SOCIAL,O,PLAN INTEGRAL DE REPARACIONES,1,-2,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0570,2026-2,157,GEOGRAFIA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),68,5,63,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0571,2026-2,157,GEOGRAFIA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,1,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0572,2026-2,157,GEOGRAFIA,J,VICTIMAS DEL TERRORISMO,0,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0573,2026-2,157,GEOGRAFIA,N,PERSONAS CON DISCAPACIDAD,0,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0574,2026-2,162,INGENIERIA GEOLOGICA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),53,9,44,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0575,2026-2,162,INGENIERIA GEOLOGICA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,1,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0576,2026-2,162,INGENIERIA GEOLOGICA,D,TRASLADO INTERNO,0,2,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0577,2026-2,162,INGENIERIA GEOLOGICA,E,GRADUADOS O TITULADOS,1,0,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0578,2026-2,162,INGENIERIA GEOLOGICA,F,TRASLADO EXTERNO NACIONAL,0,-5,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0579,2026-2,162,INGENIERIA GEOLOGICA,G,TRASLADO EXTERNO INTERNACIONAL,0,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0580,2026-2,162,INGENIERIA GEOLOGICA,H,DEPORTISTA CALIFICADO,0,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0581,2026-2,162,INGENIERIA GEOLOGICA,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0582,2026-2,162,INGENIERIA GEOLOGICA,J,VICTIMAS DEL TERRORISMO,1,-8,9,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0583,2026-2,162,INGENIERIA GEOLOGICA,M,COMUNIDADES NATIVAS,1,-6,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0584,2026-2,162,INGENIERIA GEOLOGICA,N,PERSONAS CON DISCAPACIDAD,1,0,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0585,2026-2,162,INGENIERIA GEOLOGICA,O,PLAN INTEGRAL DE REPARACIONES,1,-1,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0586,2026-2,1623,INGENIERIA GEOLOGICA - OYON,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),26,10,16,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0587,2026-2,1623,INGENIERIA GEOLOGICA - OYON,M,COMUNIDADES NATIVAS,0,5,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0588,2026-2,1623,INGENIERIA GEOLOGICA - OYON,N,PERSONAS CON DISCAPACIDAD,0,0,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0589,2026-2,163,INGENIERIA GEOGRAFICA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),31,1,30,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0590,2026-2,163,INGENIERIA GEOGRAFICA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,0,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0591,2026-2,163,INGENIERIA GEOGRAFICA,D,TRASLADO INTERNO,0,-4,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0592,2026-2,163,INGENIERIA GEOGRAFICA,N,PERSONAS CON DISCAPACIDAD,0,-4,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0593,2026-2,165,INGENIERIA DE MINAS,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),25,3,22,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0594,2026-2,165,INGENIERIA DE MINAS,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,2,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0595,2026-2,165,INGENIERIA DE MINAS,D,TRASLADO INTERNO,2,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0596,2026-2,165,INGENIERIA DE MINAS,E,GRADUADOS O TITULADOS,1,1,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0597,2026-2,165,INGENIERIA DE MINAS,F,TRASLADO EXTERNO NACIONAL,0,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0598,2026-2,165,INGENIERIA DE MINAS,N,PERSONAS CON DISCAPACIDAD,1,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0599,2026-2,1653,INGENIERIA DE MINAS - OYON,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),43,-2,45,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0600,2026-2,1653,INGENIERIA DE MINAS - OYON,M,COMUNIDADES NATIVAS,0,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0601,2026-2,1653,INGENIERIA DE MINAS - OYON,N,PERSONAS CON DISCAPACIDAD,0,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0602,2026-2,166,INGENIERIA METALURGICA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),30,9,21,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0603,2026-2,166,INGENIERIA METALURGICA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,3,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0604,2026-2,166,INGENIERIA METALURGICA,D,TRASLADO INTERNO,0,-8,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0605,2026-2,166,INGENIERIA METALURGICA,E,GRADUADOS O TITULADOS,0,-8,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0606,2026-2,166,INGENIERIA METALURGICA,F,TRASLADO EXTERNO NACIONAL,1,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0607,2026-2,166,INGENIERIA METALURGICA,G,TRASLADO EXTERNO INTERNACIONAL,0,-8,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0608,2026-2,166,INGENIERIA METALURGICA,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,-2,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0609,2026-2,166,INGENIERIA METALURGICA,M,COMUNIDADES NATIVAS,1,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0610,2026-2,166,INGENIERIA METALURGICA,N,PERSONAS CON DISCAPACIDAD,0,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0611,2026-2,166,INGENIERIA METALURGICA,O,PLAN INTEGRAL DE REPARACIONES,1,-8,9,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0612,2026-2,167,INGENIERIA CIVIL,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),36,5,31,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0613,2026-2,167,INGENIERIA CIVIL,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,2,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0614,2026-2,167,INGENIERIA CIVIL,D,TRASLADO INTERNO,1,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0615,2026-2,167,INGENIERIA CIVIL,F,TRASLADO EXTERNO NACIONAL,1,-4,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0616,2026-2,167,INGENIERIA CIVIL,J,VICTIMAS DEL TERRORISMO,0,-1,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0617,2026-2,167,INGENIERIA CIVIL,N,PERSONAS CON DISCAPACIDAD,3,-1,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0618,2026-2,168,INGENIERIA AMBIENTAL,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),20,-7,27,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0619,2026-2,168,INGENIERIA AMBIENTAL,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,2,2,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0620,2026-2,168,INGENIERIA AMBIENTAL,D,TRASLADO INTERNO,2,-7,9,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0621,2026-2,168,INGENIERIA AMBIENTAL,N,PERSONAS CON DISCAPACIDAD,1,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0622,2026-2,169,ARQUITECTURA Y URBANISMO,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),26,-8,34,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0623,2026-2,169,ARQUITECTURA Y URBANISMO,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,2,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0624,2026-2,169,ARQUITECTURA Y URBANISMO,N,PERSONAS CON DISCAPACIDAD,2,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0625,2026-2,171,INGENIERIA INDUSTRIAL,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),90,-8,98,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0626,2026-2,171,INGENIERIA INDUSTRIAL,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,13,-6,19,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0627,2026-2,171,INGENIERIA INDUSTRIAL,D,TRASLADO INTERNO,4,-8,12,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0628,2026-2,171,INGENIERIA INDUSTRIAL,E,GRADUADOS O TITULADOS,3,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0629,2026-2,171,INGENIERIA INDUSTRIAL,F,TRASLADO EXTERNO NACIONAL,1,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0630,2026-2,171,INGENIERIA INDUSTRIAL,J,VICTIMAS DEL TERRORISMO,0,-4,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0631,2026-2,171,INGENIERIA INDUSTRIAL,M,COMUNIDADES NATIVAS,1,2,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0632,2026-2,171,INGENIERIA INDUSTRIAL,N,PERSONAS CON DISCAPACIDAD,3,2,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0633,2026-2,1714,INGENIERIA INDUSTRIAL - CHILCA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),32,-4,36,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0634,2026-2,1714,INGENIERIA INDUSTRIAL - CHILCA,N,PERSONAS CON DISCAPACIDAD,0,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0635,2026-2,172,INGENIERIA TEXTIL Y CONFECCIONES,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),50,-5,55,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0636,2026-2,172,INGENIERIA TEXTIL Y CONFECCIONES,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,1,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0637,2026-2,172,INGENIERIA TEXTIL Y CONFECCIONES,D,TRASLADO INTERNO,0,-1,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0638,2026-2,172,INGENIERIA TEXTIL Y CONFECCIONES,E,GRADUADOS O TITULADOS,0,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0639,2026-2,172,INGENIERIA TEXTIL Y CONFECCIONES,J,VICTIMAS DEL TERRORISMO,0,-5,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0640,2026-2,172,INGENIERIA TEXTIL Y CONFECCIONES,M,COMUNIDADES NATIVAS,1,-1,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0641,2026-2,172,INGENIERIA TEXTIL Y CONFECCIONES,N,PERSONAS CON DISCAPACIDAD,0,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0642,2026-2,173,INGENIERIA DE SEGURIDAD Y SALUD EN EL TRABAJO,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),30,-8,38,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0643,2026-2,173,INGENIERIA DE SEGURIDAD Y SALUD EN EL TRABAJO,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,3,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0644,2026-2,173,INGENIERIA DE SEGURIDAD Y SALUD EN EL TRABAJO,J,VICTIMAS DEL TERRORISMO,0,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0645,2026-2,173,INGENIERIA DE SEGURIDAD Y SALUD EN EL TRABAJO,N,PERSONAS CON DISCAPACIDAD,0,-8,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0646,2026-2,173,INGENIERIA DE SEGURIDAD Y SALUD EN EL TRABAJO,O,PLAN INTEGRAL DE REPARACIONES,1,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0647,2026-2,174,INGENIERIA LOGISTICA Y CADENA DE SUMISTRO DIGITAL,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),41,3,38,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0648,2026-2,174,INGENIERIA LOGISTICA Y CADENA DE SUMISTRO DIGITAL,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,1,1,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0649,2026-2,174,INGENIERIA LOGISTICA Y CADENA DE SUMISTRO DIGITAL,D,TRASLADO INTERNO,1,-6,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0650,2026-2,174,INGENIERIA LOGISTICA Y CADENA DE SUMISTRO DIGITAL,E,GRADUADOS O TITULADOS,2,-4,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0651,2026-2,174,INGENIERIA LOGISTICA Y CADENA DE SUMISTRO DIGITAL,J,VICTIMAS DEL TERRORISMO,0,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0652,2026-2,174,INGENIERIA LOGISTICA Y CADENA DE SUMISTRO DIGITAL,M,COMUNIDADES NATIVAS,1,1,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0653,2026-2,174,INGENIERIA LOGISTICA Y CADENA DE SUMISTRO DIGITAL,N,PERSONAS CON DISCAPACIDAD,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0654,2026-2,175,INGENIERIA DE TRANSPORTES Y SISTEMAS FERROVIARIOS,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),44,-8,52,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0655,2026-2,175,INGENIERIA DE TRANSPORTES Y SISTEMAS FERROVIARIOS,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,3,-5,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0656,2026-2,175,INGENIERIA DE TRANSPORTES Y SISTEMAS FERROVIARIOS,J,VICTIMAS DEL TERRORISMO,0,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0657,2026-2,175,INGENIERIA DE TRANSPORTES Y SISTEMAS FERROVIARIOS,N,PERSONAS CON DISCAPACIDAD,0,1,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0658,2026-2,175,INGENIERIA DE TRANSPORTES Y SISTEMAS FERROVIARIOS,O,PLAN INTEGRAL DE REPARACIONES,1,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0659,2026-2,181,PSICOLOGIA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),101,-5,106,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0660,2026-2,181,PSICOLOGIA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,10,6,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0661,2026-2,181,PSICOLOGIA,D,TRASLADO INTERNO,2,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0662,2026-2,181,PSICOLOGIA,E,GRADUADOS O TITULADOS,2,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0663,2026-2,181,PSICOLOGIA,F,TRASLADO EXTERNO NACIONAL,1,-5,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0664,2026-2,181,PSICOLOGIA,G,TRASLADO EXTERNO INTERNACIONAL,0,0,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0665,2026-2,181,PSICOLOGIA,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,-7,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0666,2026-2,181,PSICOLOGIA,J,VICTIMAS DEL TERRORISMO,1,2,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0667,2026-2,181,PSICOLOGIA,M,COMUNIDADES NATIVAS,1,5,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0668,2026-2,181,PSICOLOGIA,N,PERSONAS CON DISCAPACIDAD,5,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0669,2026-2,181,PSICOLOGIA,O,PLAN INTEGRAL DE REPARACIONES,1,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0670,2026-2,1814,PSICOLOGIA - CHILCA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),25,-3,28,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0671,2026-2,1814,PSICOLOGIA - CHILCA,N,PERSONAS CON DISCAPACIDAD,1,-8,9,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0672,2026-2,182,PSICOLOGIA ORGANIZACIONAL Y DE LA GESTION HUMANA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),28,2,26,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0673,2026-2,182,PSICOLOGIA ORGANIZACIONAL Y DE LA GESTION HUMANA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,11,-6,17,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0674,2026-2,182,PSICOLOGIA ORGANIZACIONAL Y DE LA GESTION HUMANA,D,TRASLADO INTERNO,0,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0675,2026-2,182,PSICOLOGIA ORGANIZACIONAL Y DE LA GESTION HUMANA,E,GRADUADOS O TITULADOS,1,1,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0676,2026-2,182,PSICOLOGIA ORGANIZACIONAL Y DE LA GESTION HUMANA,F,TRASLADO EXTERNO NACIONAL,1,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0677,2026-2,182,PSICOLOGIA ORGANIZACIONAL Y DE LA GESTION HUMANA,G,TRASLADO EXTERNO INTERNACIONAL,0,-5,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0678,2026-2,182,PSICOLOGIA ORGANIZACIONAL Y DE LA GESTION HUMANA,H,DEPORTISTA CALIFICADO,1,-2,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0679,2026-2,182,PSICOLOGIA ORGANIZACIONAL Y DE LA GESTION HUMANA,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,5,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0680,2026-2,182,PSICOLOGIA ORGANIZACIONAL Y DE LA GESTION HUMANA,M,COMUNIDADES NATIVAS,0,-6,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0681,2026-2,182,PSICOLOGIA ORGANIZACIONAL Y DE LA GESTION HUMANA,N,PERSONAS CON DISCAPACIDAD,1,-3,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0682,2026-2,182,PSICOLOGIA ORGANIZACIONAL Y DE LA GESTION HUMANA,O,PLAN INTEGRAL DE REPARACIONES,1,-2,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0683,2026-2,191,INGENIERIA ELECTRONICA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),61,5,56,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0684,2026-2,191,INGENIERIA ELECTRONICA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,5,2,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0685,2026-2,191,INGENIERIA ELECTRONICA,D,TRASLADO INTERNO,1,-7,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0686,2026-2,191,INGENIERIA ELECTRONICA,E,GRADUADOS O TITULADOS,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0687,2026-2,191,INGENIERIA ELECTRONICA,F,TRASLADO EXTERNO NACIONAL,1,-3,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0688,2026-2,191,INGENIERIA ELECTRONICA,G,TRASLADO EXTERNO INTERNACIONAL,0,-2,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0689,2026-2,191,INGENIERIA ELECTRONICA,H,DEPORTISTA CALIFICADO,0,2,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0690,2026-2,191,INGENIERIA ELECTRONICA,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,-7,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0691,2026-2,191,INGENIERIA ELECTRONICA,J,VICTIMAS DEL TERRORISMO,0,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0692,2026-2,191,INGENIERIA ELECTRONICA,M,COMUNIDADES NATIVAS,1,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0693,2026-2,191,INGENIERIA ELECTRONICA,N,PERSONAS CON DISCAPACIDAD,2,0,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0694,2026-2,191,INGENIERIA ELECTRONICA,O,PLAN INTEGRAL DE REPARACIONES,0,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0695,2026-2,192,INGENIERIA ELECTRICA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),58,-8,66,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0696,2026-2,192,INGENIERIA ELECTRICA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,4,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0697,2026-2,192,INGENIERIA ELECTRICA,D,TRASLADO INTERNO,0,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0698,2026-2,192,INGENIERIA ELECTRICA,E,GRADUADOS O TITULADOS,0,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0699,2026-2,192,INGENIERIA ELECTRICA,F,TRASLADO EXTERNO NACIONAL,1,-7,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0700,2026-2,192,INGENIERIA ELECTRICA,G,TRASLADO EXTERNO INTERNACIONAL,0,-3,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0701,2026-2,192,INGENIERIA ELECTRICA,H,DEPORTISTA CALIFICADO,0,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0702,2026-2,192,INGENIERIA ELECTRICA,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,-5,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0703,2026-2,192,INGENIERIA ELECTRICA,J,VICTIMAS DEL TERRORISMO,0,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0704,2026-2,192,INGENIERIA ELECTRICA,M,COMUNIDADES NATIVAS,1,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0705,2026-2,192,INGENIERIA ELECTRICA,N,PERSONAS CON DISCAPACIDAD,1,-1,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0706,2026-2,192,INGENIERIA ELECTRICA,O,PLAN INTEGRAL DE REPARACIONES,1,-5,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0707,2026-2,1924,INGENIERIA ELECTRICA - CHILCA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),19,-1,20,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0708,2026-2,1924,INGENIERIA ELECTRICA - CHILCA,N,PERSONAS CON DISCAPACIDAD,0,-2,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0709,2026-2,193,INGENIERIA DE TELECOMUNICACIONES,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),44,7,37,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0710,2026-2,193,INGENIERIA DE TELECOMUNICACIONES,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,2,-1,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0711,2026-2,193,INGENIERIA DE TELECOMUNICACIONES,D,TRASLADO INTERNO,1,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0712,2026-2,193,INGENIERIA DE TELECOMUNICACIONES,E,GRADUADOS O TITULADOS,0,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0713,2026-2,193,INGENIERIA DE TELECOMUNICACIONES,F,TRASLADO EXTERNO NACIONAL,1,-6,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0714,2026-2,193,INGENIERIA DE TELECOMUNICACIONES,G,TRASLADO EXTERNO INTERNACIONAL,0,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0715,2026-2,193,INGENIERIA DE TELECOMUNICACIONES,H,DEPORTISTA CALIFICADO,1,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0716,2026-2,193,INGENIERIA DE TELECOMUNICACIONES,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,-7,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0717,2026-2,193,INGENIERIA DE TELECOMUNICACIONES,J,VICTIMAS DEL TERRORISMO,0,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0718,2026-2,193,INGENIERIA DE TELECOMUNICACIONES,M,COMUNIDADES NATIVAS,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0719,2026-2,193,INGENIERIA DE TELECOMUNICACIONES,N,PERSONAS CON DISCAPACIDAD,1,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0720,2026-2,193,INGENIERIA DE TELECOMUNICACIONES,O,PLAN INTEGRAL DE REPARACIONES,1,-2,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0721,2026-2,194,INGENIERIA BIOMEDICA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),27,-7,34,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0722,2026-2,194,INGENIERIA BIOMEDICA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,4,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0723,2026-2,194,INGENIERIA BIOMEDICA,D,TRASLADO INTERNO,1,0,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0724,2026-2,194,INGENIERIA BIOMEDICA,E,GRADUADOS O TITULADOS,1,1,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0725,2026-2,194,INGENIERIA BIOMEDICA,F,TRASLADO EXTERNO NACIONAL,2,-8,10,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0726,2026-2,194,INGENIERIA BIOMEDICA,G,TRASLADO EXTERNO INTERNACIONAL,0,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0727,2026-2,194,INGENIERIA BIOMEDICA,H,DEPORTISTA CALIFICADO,1,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0728,2026-2,194,INGENIERIA BIOMEDICA,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,1,1,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0729,2026-2,194,INGENIERIA BIOMEDICA,J,VICTIMAS DEL TERRORISMO,1,-2,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0730,2026-2,194,INGENIERIA BIOMEDICA,M,COMUNIDADES NATIVAS,1,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0731,2026-2,194,INGENIERIA BIOMEDICA,N,PERSONAS CON DISCAPACIDAD,2,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0732,2026-2,194,INGENIERIA BIOMEDICA,O,PLAN INTEGRAL DE REPARACIONES,1,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0733,2026-2,195,INGENIERIA MECATRONICA,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),35,-1,36,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0734,2026-2,195,INGENIERIA MECATRONICA,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,3,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0735,2026-2,195,INGENIERIA MECATRONICA,D,TRASLADO INTERNO,1,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0736,2026-2,195,INGENIERIA MECATRONICA,E,GRADUADOS O TITULADOS,1,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0737,2026-2,195,INGENIERIA MECATRONICA,F,TRASLADO EXTERNO NACIONAL,0,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0738,2026-2,195,INGENIERIA MECATRONICA,G,TRASLADO EXTERNO INTERNACIONAL,0,-3,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0739,2026-2,195,INGENIERIA MECATRONICA,H,DEPORTISTA CALIFICADO,1,-2,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0740,2026-2,195,INGENIERIA MECATRONICA,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,-6,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0741,2026-2,195,INGENIERIA MECATRONICA,J,VICTIMAS DEL TERRORISMO,0,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0742,2026-2,195,INGENIERIA MECATRONICA,M,COMUNIDADES NATIVAS,1,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0743,2026-2,195,INGENIERIA MECATRONICA,N,PERSONAS CON DISCAPACIDAD,1,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0744,2026-2,195,INGENIERIA MECATRONICA,O,PLAN INTEGRAL DE REPARACIONES,1,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0745,2026-2,196,INGENIERIA NUCLEAR,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),39,9,30,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0746,2026-2,196,INGENIERIA NUCLEAR,J,VICTIMAS DEL TERRORISMO,0,-7,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0747,2026-2,196,INGENIERIA NUCLEAR,N,PERSONAS CON DISCAPACIDAD,0,1,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0748,2026-2,201,INGENIERIA DE SISTEMAS,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),50,2,48,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0749,2026-2,201,INGENIERIA DE SISTEMAS,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,4,-7,11,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0750,2026-2,201,INGENIERIA DE SISTEMAS,D,TRASLADO INTERNO,2,1,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0751,2026-2,201,INGENIERIA DE SISTEMAS,E,GRADUADOS O TITULADOS,1,11,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0752,2026-2,201,INGENIERIA DE SISTEMAS,F,TRASLADO EXTERNO NACIONAL,2,3,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0753,2026-2,201,INGENIERIA DE SISTEMAS,G,TRASLADO EXTERNO INTERNACIONAL,0,-1,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0754,2026-2,201,INGENIERIA DE SISTEMAS,H,DEPORTISTA CALIFICADO,0,-6,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0755,2026-2,201,INGENIERIA DE SISTEMAS,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,-4,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0756,2026-2,201,INGENIERIA DE SISTEMAS,J,VICTIMAS DEL TERRORISMO,0,6,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0757,2026-2,201,INGENIERIA DE SISTEMAS,M,COMUNIDADES NATIVAS,1,-6,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0758,2026-2,201,INGENIERIA DE SISTEMAS,N,PERSONAS CON DISCAPACIDAD,3,-8,11,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0759,2026-2,201,INGENIERIA DE SISTEMAS,O,PLAN INTEGRAL DE REPARACIONES,1,-3,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0760,2026-2,202,INGENIERIA DE SOFTWARE,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),49,0,49,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0761,2026-2,202,INGENIERIA DE SOFTWARE,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,4,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0762,2026-2,202,INGENIERIA DE SOFTWARE,D,TRASLADO INTERNO,2,-6,8,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0763,2026-2,202,INGENIERIA DE SOFTWARE,E,GRADUADOS O TITULADOS,0,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0764,2026-2,202,INGENIERIA DE SOFTWARE,F,TRASLADO EXTERNO NACIONAL,1,-6,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0765,2026-2,202,INGENIERIA DE SOFTWARE,G,TRASLADO EXTERNO INTERNACIONAL,0,-5,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0766,2026-2,202,INGENIERIA DE SOFTWARE,H,DEPORTISTA CALIFICADO,0,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0767,2026-2,202,INGENIERIA DE SOFTWARE,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0768,2026-2,202,INGENIERIA DE SOFTWARE,J,VICTIMAS DEL TERRORISMO,1,1,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0769,2026-2,202,INGENIERIA DE SOFTWARE,M,COMUNIDADES NATIVAS,1,8,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0770,2026-2,202,INGENIERIA DE SOFTWARE,N,PERSONAS CON DISCAPACIDAD,3,1,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0771,2026-2,202,INGENIERIA DE SOFTWARE,O,PLAN INTEGRAL DE REPARACIONES,1,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0772,2026-2,203,CIENCIA DE LA COMPUTACION,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),53,12,41,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0773,2026-2,203,CIENCIA DE LA COMPUTACION,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,3,-3,6,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0774,2026-2,203,CIENCIA DE LA COMPUTACION,D,TRASLADO INTERNO,0,-4,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0775,2026-2,203,CIENCIA DE LA COMPUTACION,E,GRADUADOS O TITULADOS,0,-3,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0776,2026-2,203,CIENCIA DE LA COMPUTACION,F,TRASLADO EXTERNO NACIONAL,0,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0777,2026-2,203,CIENCIA DE LA COMPUTACION,G,TRASLADO EXTERNO INTERNACIONAL,0,12,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0778,2026-2,203,CIENCIA DE LA COMPUTACION,H,DEPORTISTA CALIFICADO,0,-7,7,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0779,2026-2,203,CIENCIA DE LA COMPUTACION,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0780,2026-2,203,CIENCIA DE LA COMPUTACION,J,VICTIMAS DEL TERRORISMO,0,1,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0781,2026-2,203,CIENCIA DE LA COMPUTACION,M,COMUNIDADES NATIVAS,0,-2,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0782,2026-2,203,CIENCIA DE LA COMPUTACION,N,PERSONAS CON DISCAPACIDAD,0,-4,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0783,2026-2,203,CIENCIA DE LA COMPUTACION,O,PLAN INTEGRAL DE REPARACIONES,1,-4,5,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0784,2026-2,204,INGENIERIA DE INTELIGENCIA ARTIFICIAL,A,EDUCACION BASICA REGULAR (EBR) Y EDUCACION BASICA ALTERNATIVA (EBA),44,1,43,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0785,2026-2,204,INGENIERIA DE INTELIGENCIA ARTIFICIAL,C,PRIMEROS PUESTOS DE EDUCACION SECUNDARIA,4,1,3,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0786,2026-2,204,INGENIERIA DE INTELIGENCIA ARTIFICIAL,D,TRASLADO INTERNO,2,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0787,2026-2,204,INGENIERIA DE INTELIGENCIA ARTIFICIAL,E,GRADUADOS O TITULADOS,1,-1,2,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0788,2026-2,204,INGENIERIA DE INTELIGENCIA ARTIFICIAL,F,TRASLADO EXTERNO NACIONAL,0,-4,4,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0789,2026-2,204,INGENIERIA DE INTELIGENCIA ARTIFICIAL,G,TRASLADO EXTERNO INTERNACIONAL,0,-1,1,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0790,2026-2,204,INGENIERIA DE INTELIGENCIA ARTIFICIAL,H,DEPORTISTA CALIFICADO,1,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0791,2026-2,204,INGENIERIA DE INTELIGENCIA ARTIFICIAL,I,DEPORTISTAS CALIFICADOS DE ALTO NIVEL,0,4,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0792,2026-2,204,INGENIERIA DE INTELIGENCIA ARTIFICIAL,J,VICTIMAS DEL TERRORISMO,0,10,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0793,2026-2,204,INGENIERIA DE INTELIGENCIA ARTIFICIAL,M,COMUNIDADES NATIVAS,1,9,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0794,2026-2,204,INGENIERIA DE INTELIGENCIA ARTIFICIAL,N,PERSONAS CON DISCAPACIDAD,2,7,0,SINTETICO: escenario didactico; no es planificacion institucional real
+20262_R0795,2026-2,204,INGENIERIA DE INTELIGENCIA ARTIFICIAL,O,PLAN INTEGRAL DE REPARACIONES,1,0,1,SINTETICO: escenario didactico; no es planificacion institucional real

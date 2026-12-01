@@ -1,9 +1,8 @@
-﻿
-import { Navigate, Route, Routes } from 'react-router-dom' // MODIFICADO: usar react-router-dom
+﻿import { Navigate, Route, Routes } from 'react-router-dom'
 import AppLayout from './layouts/AppLayout'
-import DashboardPage from './pages/DashboardPage'
-import ReportsPage from './pages/ReportsPage'
 import AssistantPage from './pages/AssistantPage'
+import DashboardPage from './pages/DashboardPage'
+import PostulantesPage from './pages/PostulantesPage'
 import './App.css'
 
 export default function App() {
@@ -11,7 +10,7 @@ export default function App() {
     <Routes>
       <Route element={<AppLayout />}>
         <Route index element={<DashboardPage />} />
-        <Route path="reportes" element={<ReportsPage />} />
+        <Route path="postulantes" element={<PostulantesPage />} />
         <Route path="asistente" element={<AssistantPage />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Route>

@@ -1,143 +1,351 @@
-﻿
-import { ArrowDownRight, ArrowUpRight, ShoppingBag, Wallet, ReceiptText, ChartNoAxesCombined } from 'lucide-react'
+﻿import { useMemo, useState } from 'react'
 import {
-  Area, AreaChart, CartesianGrid, ResponsiveContainer, Tooltip,
-  XAxis, YAxis, PieChart, Pie, Cell,
+  AlertTriangle,
+  ArrowDownRight,
+  ArrowUpRight,
+  BarChart3,
+  Building2,
+  GraduationCap,
+  Layers,
+  Target,
+  TrendingUp,
+  Users,
+} from 'lucide-react'
+import {
+  Bar,
+  BarChart,
+  CartesianGrid,
+  Cell,
+  Legend,
+  Line,
+  LineChart,
+  ResponsiveContainer,
+  Tooltip,
+  XAxis,
+  YAxis,
 } from 'recharts'
-import { salesData, monthlySales, categorySales, orders, formatCurrency, formatCompactCurrency } from '../data/salesData'
+import ChartCard from '../components/ChartCard'
+import KpiCard from '../components/KpiCard'
+import QuestionCard from '../components/QuestionCard'
+import {
+  getChartDataPorPeriodoModalidad,
+  getPregunta1Inclusion,
+  getPregunta2AltaDemanda,
+  getPregunta3Modalidades,
+  getResumenGeneral,
+  getTopEscuelasChart,
+} from '../data/vacantes'
+import { formatDecimal, formatNumber, formatPercent, formatSigned, shortText } from '../utils/format'
 
-// NUEVO: Componente reutilizable para mostrar indicadores del negocio.
-function KpiCard({ label, value, detail, icon: Icon, trend = '+10.4%' }) {
+const COLORS = {
+  navy: '#14243a',
+  teal: '#3b8c7a',
+  tealSoft: '#9cc5bd',
+  sky: '#5b8fd9',
+  amber: '#d4942a',
+  rose: '#c75b6f',
+  slate: '#8a9bb0',
+  grid: '#e8eef4',
+}
+
+function TooltipBox({ active, payload, label }) {
+  if (!active || !payload?.length) return null
   return (
-    <article className="kpi-card">
-      <div className="flex justify-between items-center gap-3">
-        <span className="kpi-label">{label}</span>
-        <div className="w-9 h-9 rounded-xl bg-blue-50 text-blue-600 grid place-items-center">
-          <Icon size={18} />
+    <div className="chart-tooltip">
+      <div className="chart-tooltip-title">{label}</div>
+      {payload.map((entry) => (
+        <div key={entry.dataKey} className="chart-tooltip-row">
+          <span style={{ color: entry.color }}>{entry.name || entry.dataKey}</span>
+          <strong>{formatNumber(entry.value)}</strong>
         </div>
-      </div>
-      <div className="kpi-value">{value}</div>
-      <div className="kpi-foot">
-        <span className="positive"><ArrowUpRight size={13} className="inline" /> {trend}</span>
-        <span> {detail}</span>
-      </div>
-    </article>
+      ))}
+    </div>
   )
 }
 
-// NUEVO: Asigna un estilo visual según el estado del pedido.
-function StatusPill({ status }) {
-  const className = status === 'Completado'
-    ? 'completed'
-    : status === 'Pendiente' ? 'pending' : 'cancelled'
-
-  return <span className={`pill ${className}`}>{status}</span>
-}
-
 export default function DashboardPage() {
+  const [topN, setTopN] = useState(10)
+  const resumen = useMemo(() => getResumenGeneral(), [])
+  const periodoChart = useMemo(() => getChartDataPorPeriodoModalidad(), [])
+  const topEscuelas = useMemo(() => getTopEscuelasChart(topN), [topN])
+  const pregunta1 = useMemo(() => getPregunta1Inclusion(), [])
+  const pregunta2 = useMemo(() => getPregunta2AltaDemanda(), [])
+  const pregunta3 = useMemo(() => getPregunta3Modalidades(), [])
+
+  const p1Chart = pregunta1.byModalidad.map((m) => ({
+    modalidad: shortText(m.modalidad.replace('DEPORTISTAS CALIFICADOS DE ALTO NIVEL', 'Deportistas alto nivel').replace('PERSONAS CON DISCAPACIDAD', 'Personas con discapacidad').replace('COMUNIDADES NATIVAS', 'Comunidades nativas').replace('VICTIMAS DEL TERRORISMO', 'Víctimas del terrorismo').replace('DEPORTISTA CALIFICADO', 'Deportista calificado'), 22),
+    modalidadCompleta: m.modalidad,
+    '2026-1': m.byPeriodo.find((p) => p.periodo === '2026-1')?.planificadas || 0,
+    '2026-2': m.byPeriodo.find((p) => p.periodo === '2026-2')?.planificadas || 0,
+    '2027-1 (proy.)': m.proyectado20271,
+    '2027-2 (proy.)': m.proyectado20272,
+  }))
+
+  const p2Chart = [...pregunta2.ranked]
+    .sort((a, b) => b.variacion - a.variacion)
+    .slice(0, 12)
+    .map((e) => ({
+      escuela: shortText(e.escuela, 24),
+      escuelaCompleta: e.escuela,
+      variacion: e.variacion,
+      ofertadas: e.ofertadas,
+      planificadas: e.planificadas,
+    }))
+
+  const p3TipoChart = pregunta3.byTipo.map((t) => ({
+    tipo: t.tipo,
+    ofertadas: t.ofertadas,
+    planificadas: t.planificadas,
+    share: t.share,
+    avgVariacion: t.avgVariacion,
+  }))
+
   return (
-    <div className="space-y-6">
-      <section className="flex flex-wrap items-end justify-between gap-4">
-        <div>
-          <div className="eyebrow">RESUMEN GENERAL</div>
-          <h1 className="page-title">¡Hola! Aquí está tu tienda.</h1>
-          <p className="page-subtitle">Una vista rápida del rendimiento comercial de tu negocio.</p>
+    <div className="dashboard-page">
+      <section className="page-head">
+        <div className="page-head-copy">
+          <div className="eyebrow"><span className="eyebrow-dot" /> PLANIFICACIÓN ACADÉMICA</div>
+          <h1 className="page-title">Dashboard predictivo de vacantes</h1>
+          <p className="page-subtitle">
+            Análisis de 973 registros sintéticos de planificación de vacantes (2026-1 y 2026-2) para anticipar demanda,
+            identificar variaciones por escuela y optimizar la distribución por modalidad de admisión.
+          </p>
         </div>
-        <div className="text-xs text-slate-500 bg-white border border-slate-200 rounded-lg px-3 py-2">
-          Periodo: enero – junio 2026
+        <div className="head-actions">
+          <div className="source-pill"><BarChart3 size={14} /> CSV: Planificación Vacantes</div>
+          <div className="period-select static"><Layers size={14} /> 2 periodos</div>
         </div>
       </section>
 
-      {/* NUEVO: Tarjetas con los principales indicadores de ventas y pedidos. */}
-      <section className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
-        <KpiCard label="Ventas totales" value={formatCompactCurrency(salesData.totalSales)} detail="vs. periodo anterior" icon={Wallet} trend="+10.4%" />
-        <KpiCard label="Pedidos recibidos" value={salesData.totalOrders.toLocaleString('es-PE')} detail="vs. periodo anterior" icon={ShoppingBag} trend="+10.3%" />
-        <KpiCard label="Ticket promedio" value={formatCurrency(salesData.averageTicket)} detail="por pedido" icon={ReceiptText} trend="+4.8%" />
-        <KpiCard label="Categoría principal" value={salesData.topCategory} detail="mayores ingresos" icon={ChartNoAxesCombined} trend="+8.2%" />
+      <section className="kpi-grid">
+        <KpiCard
+          label="Vacantes ofertadas"
+          value={formatNumber(resumen.totalOfertadas)}
+          badge="Total 2026-1 y 2026-2"
+          icon={Users}
+        />
+        <KpiCard
+          label="Vacantes planificadas"
+          value={formatNumber(resumen.totalPlanificadas)}
+          badge={`${formatSigned(((resumen.totalPlanificadas - resumen.totalOfertadas) / resumen.totalOfertadas) * 100, 1)}% vs ofertadas`}
+          icon={Target}
+          accent="navy"
+        />
+        <KpiCard
+          label="Variación promedio"
+          value={formatSigned(resumen.avgVariacion, 2)}
+          badge="Por registro escuela-modalidad"
+          icon={TrendingUp}
+        />
+        <KpiCard
+          label="Cobertura analizada"
+          value={`${resumen.escuelas}`}
+          badge={`${resumen.modalidades} modalidades de admisión`}
+          icon={GraduationCap}
+          accent="navy"
+        />
       </section>
 
-      <section className="grid grid-cols-1 xl:grid-cols-3 gap-5">
-        {/* NUEVO: Gráfico de área para visualizar las ventas mensuales. */}
-        <article className="panel xl:col-span-2">
-          <div className="flex flex-wrap items-start justify-between gap-3 mb-6">
-            <div>
-              <h2 className="panel-title">Evolución de ventas</h2>
-              <p className="panel-subtitle">Ingresos mensuales en soles (S/)</p>
+      <section className="overview-grid">
+        <ChartCard
+          title="Vacantes por periodo"
+          subtitle="Comparación de vacantes ofertadas vs planificadas simuladas"
+        >
+          <div className="chart-h-280">
+            <ResponsiveContainer width="100%" height="100%">
+              <BarChart data={periodoChart} margin={{ top: 8, right: 12, left: -10, bottom: 0 }}>
+                <CartesianGrid stroke={COLORS.grid} strokeDasharray="4 4" vertical={false} />
+                <XAxis dataKey="periodo" tick={{ fill: '#5b6b80', fontSize: 12 }} axisLine={false} tickLine={false} />
+                <YAxis tick={{ fill: '#5b6b80', fontSize: 12 }} axisLine={false} tickLine={false} />
+                <Tooltip content={<TooltipBox />} />
+                <Legend />
+                <Bar dataKey="ofertadas" name="Ofertadas" fill={COLORS.tealSoft} radius={[6, 6, 0, 0]} />
+                <Bar dataKey="planificadas" name="Planificadas" fill={COLORS.navy} radius={[6, 6, 0, 0]} />
+              </BarChart>
+            </ResponsiveContainer>
+          </div>
+        </ChartCard>
+
+        <ChartCard
+          title="Escuelas con mayor oferta"
+          subtitle="Top escuelas por vacantes ofertadas"
+          action={
+            <select className="mini-select" value={topN} onChange={(e) => setTopN(Number(e.target.value))}>
+              <option value={8}>Top 8</option>
+              <option value={10}>Top 10</option>
+              <option value={12}>Top 12</option>
+            </select>
+          }
+        >
+          <div className="chart-h-280">
+            <ResponsiveContainer width="100%" height="100%">
+              <BarChart data={topEscuelas} layout="vertical" margin={{ top: 0, right: 16, left: 0, bottom: 0 }}>
+                <CartesianGrid stroke={COLORS.grid} strokeDasharray="4 4" horizontal={false} />
+                <XAxis type="number" tick={{ fill: '#5b6b80', fontSize: 11 }} axisLine={false} tickLine={false} />
+                <YAxis type="category" dataKey="escuela" width={150} tick={{ fill: '#5b6b80', fontSize: 11 }} axisLine={false} tickLine={false} />
+                <Tooltip content={<TooltipBox />} />
+                <Bar dataKey="ofertadas" name="Ofertadas" fill={COLORS.teal} radius={[0, 6, 6, 0]} barSize={14} />
+              </BarChart>
+            </ResponsiveContainer>
+          </div>
+        </ChartCard>
+      </section>
+
+      <QuestionCard
+        number={1}
+        title="¿Cuál será la demanda de vacantes para las modalidades de inclusión social en 2027-1 y 2027-2?"
+        description="Analiza la evolución de modalidades de inclusión (Personas con Discapacidad, Comunidades Nativas, Víctimas del Terrorismo, Deportista Calificado y Deportistas Calificados de Alto Nivel) considerando su variación histórica entre 2026-1 y 2026-2. La proyección estima vacantes planificadas futuras para anticipar recursos de accesibilidad, becas, acompañamiento y capacidad institucional."
+        objective="Planificar infraestructura inclusiva, presupuesto de apoyos especiales y capacitación docente con anticipación, asegurando cumplimiento de políticas de equidad."
+      >
+        <div className="question-grid">
+          <ChartCard title="Proyección por modalidad de inclusión" subtitle="Planificadas históricas y proyección estimada">
+            <div className="chart-h-320">
+              <ResponsiveContainer width="100%" height="100%">
+                <BarChart data={p1Chart} margin={{ top: 8, right: 12, left: -10, bottom: 0 }}>
+                  <CartesianGrid stroke={COLORS.grid} strokeDasharray="4 4" vertical={false} />
+                  <XAxis dataKey="modalidad" tick={{ fill: '#5b6b80', fontSize: 11 }} axisLine={false} tickLine={false} interval={0} angle={-12} textAnchor="end" height={58} />
+                  <YAxis tick={{ fill: '#5b6b80', fontSize: 11 }} axisLine={false} tickLine={false} />
+                  <Tooltip content={<TooltipBox />} />
+                  <Legend />
+                  <Bar dataKey="2026-1" fill="#c7d7e2" radius={[4, 4, 0, 0]} />
+                  <Bar dataKey="2026-2" fill={COLORS.tealSoft} radius={[4, 4, 0, 0]} />
+                  <Bar dataKey="2027-1 (proy.)" fill={COLORS.teal} radius={[4, 4, 0, 0]} />
+                  <Bar dataKey="2027-2 (proy.)" fill={COLORS.navy} radius={[4, 4, 0, 0]} />
+                </BarChart>
+              </ResponsiveContainer>
             </div>
-            <div className="text-xs font-bold text-blue-700 bg-blue-50 px-3 py-2 rounded-lg">2026</div>
-          </div>
-          <div className="h-64 w-full">
-            <ResponsiveContainer width="100%" height="100%">
-              <AreaChart data={monthlySales} margin={{ top: 8, right: 8, left: 0, bottom: 0 }}>
-                <defs>
-                  <linearGradient id="salesFill" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stopColor="#3b82f6" stopOpacity={0.2} />
-                    <stop offset="95%" stopColor="#3b82f6" stopOpacity={0.01} />
-                  </linearGradient>
-                </defs>
-                <CartesianGrid stroke="#edf2f7" strokeDasharray="4 4" vertical={false} />
-                <XAxis dataKey="month" axisLine={false} tickLine={false} tick={{ fill: '#91a0b4', fontSize: 11 }} dy={10} />
-                <YAxis axisLine={false} tickLine={false} tick={{ fill: '#91a0b4', fontSize: 10 }} tickFormatter={(v) => `${v / 1000}k`} width={38} />
-                <Tooltip formatter={(value) => formatCurrency(Number(value))} contentStyle={{ borderRadius: 12, border: '1px solid #e5edf6', fontSize: 12 }} />
-                <Area type="monotone" dataKey="sales" name="Ventas" stroke="#3478f6" strokeWidth={3} fill="url(#salesFill)" />
-              </AreaChart>
-            </ResponsiveContainer>
-          </div>
-          <p className="text-xs text-slate-400 mt-3">Fuente: conjunto de datos de demostración.</p>
-        </article>
+          </ChartCard>
 
-        {/* NUEVO: Gráfico circular para comparar las categorías de venta. */}
-        <article className="panel">
-          <h2 className="panel-title">Ventas por categoría</h2>
-          <p className="panel-subtitle">Distribución de ingresos</p>
-          <div className="h-52 mt-3">
-            <ResponsiveContainer width="100%" height="100%">
-              <PieChart>
-                <Pie data={categorySales} dataKey="value" nameKey="name" innerRadius={55} outerRadius={78} paddingAngle={3} stroke="none">
-                  {categorySales.map((item) => <Cell key={item.name} fill={item.color} />)}
-                </Pie>
-                <Tooltip formatter={(value) => formatCurrency(Number(value))} contentStyle={{ borderRadius: 12, fontSize: 12 }} />
-              </PieChart>
-            </ResponsiveContainer>
+          <div className="insight-stack">
+            <div className="insight-card">
+              <div className="insight-label">Total planificado inclusión</div>
+              <div className="insight-value">{formatNumber(pregunta1.totales.planificadas)}</div>
+              <div className="insight-meta">Proyección 2027-1: <strong>{formatNumber(pregunta1.totales.proyectado20271)}</strong> · 2027-2: <strong>{formatNumber(pregunta1.totales.proyectado20272)}</strong></div>
+            </div>
+            <div className="table-wrap compact">
+              <table className="data-table">
+                <thead>
+                  <tr><th>Modalidad</th><th>Plan. 2026</th><th>Var. prom.</th><th>Proy. 2027-1</th></tr>
+                </thead>
+                <tbody>
+                  {pregunta1.byModalidad.map((m) => (
+                    <tr key={m.modalidad}>
+                      <td>{shortText(m.modalidad, 34)}</td>
+                      <td>{formatNumber(m.planificadas)}</td>
+                      <td className={m.avgVariacion >= 0 ? 'positive' : 'negative'}>{formatSigned(m.avgVariacion, 2)}</td>
+                      <td><strong>{formatNumber(m.proyectado20271)}</strong></td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
           </div>
-          <div className="space-y-3 mt-1">
-            {categorySales.map((item) => (
-              <div key={item.name} className="flex items-center justify-between gap-3 text-xs">
-                <div className="flex items-center gap-2 text-slate-600">
-                  <span className="w-2.5 h-2.5 rounded-full" style={{ background: item.color }} />
-                  {item.name}
-                </div>
-                <span className="font-bold text-slate-700">{formatCompactCurrency(item.value)}</span>
+        </div>
+      </QuestionCard>
+
+      <QuestionCard
+        number={2}
+        title="¿Qué escuelas de alta demanda experimentarán mayor variación o riesgo de saturación en los próximos periodos?"
+        description="Identifica escuelas con oferta alta (≥100 vacantes) y compara su variación planificada acumulada. Las escuelas con variación positiva sostenida señalan expansión y posible presión sobre infraestructura; las de variación negativa indican contracción, riesgo de vacantes ociosas y oportunidad de reasignación de recursos."
+        objective="Priorizar inversión en infraestructura, contratación docente y reasignación presupuestal entre escuelas en expansión y contracción."
+      >
+        <div className="question-grid">
+          <ChartCard title="Variación acumulada en escuelas de alta demanda" subtitle="Positivo = expansión, negativo = contracción">
+            <div className="chart-h-360">
+              <ResponsiveContainer width="100%" height="100%">
+                <BarChart data={p2Chart} layout="vertical" margin={{ top: 0, right: 20, left: 0, bottom: 0 }}>
+                  <CartesianGrid stroke={COLORS.grid} strokeDasharray="4 4" horizontal={false} />
+                  <XAxis type="number" tick={{ fill: '#5b6b80', fontSize: 11 }} axisLine={false} tickLine={false} />
+                  <YAxis type="category" dataKey="escuela" width={155} tick={{ fill: '#5b6b80', fontSize: 11 }} axisLine={false} tickLine={false} />
+                  <Tooltip content={<TooltipBox />} />
+                  <Bar dataKey="variacion" name="Variación" radius={[0, 6, 6, 0]} barSize={14}>
+                    {p2Chart.map((entry) => (
+                      <Cell key={entry.escuelaCompleta} fill={entry.variacion >= 0 ? COLORS.teal : COLORS.rose} />
+                    ))}
+                  </Bar>
+                </BarChart>
+              </ResponsiveContainer>
+            </div>
+          </ChartCard>
+
+          <div className="insight-stack">
+            <div className="risk-grid">
+              <div className="risk-card up">
+                <div className="risk-card-head"><ArrowUpRight size={16} /> Mayor expansión</div>
+                {pregunta2.expansion.slice(0, 4).map((e) => (
+                  <div key={e.escuela} className="risk-row">
+                    <span>{shortText(e.escuela, 26)}</span>
+                    <strong>+{formatNumber(e.variacion)}</strong>
+                  </div>
+                ))}
               </div>
-            ))}
+              <div className="risk-card down">
+                <div className="risk-card-head"><ArrowDownRight size={16} /> Mayor contracción</div>
+                {pregunta2.contraccion.slice(0, 4).map((e) => (
+                  <div key={e.escuela} className="risk-row">
+                    <span>{shortText(e.escuela, 26)}</span>
+                    <strong>{formatNumber(e.variacion)}</strong>
+                  </div>
+                ))}
+              </div>
+            </div>
+            <div className="insight-card warning">
+              <div className="insight-label"><AlertTriangle size={14} /> Señal de planificación</div>
+              <p>Las escuelas con variación negativa sostenida y alta oferta requieren revisión de demanda real, capacidad docente y posible rediseño de cupos antes de 2027-1.</p>
+            </div>
           </div>
-        </article>
-      </section>
+        </div>
+      </QuestionCard>
 
-      {/* NUEVO: Tabla de los cinco pedidos más recientes. */}
-      <section className="panel">
-        <div className="flex flex-wrap items-center justify-between gap-3 mb-5">
-          <div>
-            <h2 className="panel-title">Pedidos recientes</h2>
-            <p className="panel-subtitle">Últimas transacciones de ejemplo</p>
+      <QuestionCard
+        number={3}
+        title="¿Cuál será la distribución óptima de vacantes entre modalidades regulares, especiales y de inclusión para 2027-1?"
+        description="Compara la participación actual de modalidades regulares (EBR/EBA), especiales (Centro Preuniversitario, Primeros Puestos) y de inclusión/otras. A partir de las tasas de variación promedio observadas, se proyecta la evolución de la participación para detectar si las modalidades especiales alcanzarán un mayor peso y cómo equilibrar equidad, meritocracia y eficiencia de ocupación."
+        objective="Diseñar una política de admisión basada en evidencia que balancee acceso, calidad y ocupación efectiva de vacantes."
+      >
+        <div className="question-grid">
+          <ChartCard title="Proyección de participación por tipo de modalidad" subtitle="Participación porcentual estimada sobre el total de vacantes">
+            <div className="chart-h-320">
+              <ResponsiveContainer width="100%" height="100%">
+                <LineChart data={pregunta3.proyeccion} margin={{ top: 8, right: 16, left: -10, bottom: 0 }}>
+                  <CartesianGrid stroke={COLORS.grid} strokeDasharray="4 4" vertical={false} />
+                  <XAxis dataKey="periodo" tick={{ fill: '#5b6b80', fontSize: 12 }} axisLine={false} tickLine={false} />
+                  <YAxis tick={{ fill: '#5b6b80', fontSize: 12 }} axisLine={false} tickLine={false} domain={[0, 100]} tickFormatter={(v) => `${v}%`} />
+                  <Tooltip formatter={(value, name) => [`${formatDecimal(value, 1)}%`, name]} />
+                  <Legend />
+                  <Line type="monotone" dataKey="regulares" name="Regulares" stroke={COLORS.navy} strokeWidth={3} dot={{ r: 4 }} />
+                  <Line type="monotone" dataKey="especiales" name="Especiales" stroke={COLORS.teal} strokeWidth={3} dot={{ r: 4 }} />
+                  <Line type="monotone" dataKey="otras" name="Inclusión/Otras" stroke={COLORS.amber} strokeWidth={3} dot={{ r: 4 }} />
+                </LineChart>
+              </ResponsiveContainer>
+            </div>
+          </ChartCard>
+
+          <div className="insight-stack">
+            <div className="table-wrap compact">
+              <table className="data-table">
+                <thead>
+                  <tr><th>Tipo</th><th>Ofertadas</th><th>Participación</th><th>Var. prom.</th></tr>
+                </thead>
+                <tbody>
+                  {p3TipoChart.map((t) => (
+                    <tr key={t.tipo}>
+                      <td><strong>{t.tipo}</strong></td>
+                      <td>{formatNumber(t.ofertadas)}</td>
+                      <td>{formatPercent(t.share, 1)}</td>
+                      <td className={t.avgVariacion >= 0 ? 'positive' : 'negative'}>{formatSigned(t.avgVariacion, 2)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <div className="insight-card">
+              <div className="insight-label"><Building2 size={14} /> Recomendación</div>
+              <p>Mantener una base regular sólida, pero reservar crecimiento controlado para modalidades especiales e inclusión, condicionado a tasas históricas de ocupación y capacidad operativa por escuela.</p>
+            </div>
           </div>
-          <a href="/reportes" className="text-xs font-bold text-blue-600 hover:text-blue-800">Ver todos los reportes →</a>
         </div>
-        <div className="table-wrap">
-          <table className="data-table">
-            <thead><tr><th>Pedido</th><th>Cliente</th><th>Producto</th><th>Fecha</th><th>Importe</th><th>Estado</th></tr></thead>
-            <tbody>
-              {orders.slice(0, 5).map((order) => (
-                <tr key={order.id}>
-                  <td>{order.id}</td><td>{order.customer}</td><td>{order.product}</td>
-                  <td>{order.date}</td><td>{formatCurrency(order.amount)}</td>
-                  <td><StatusPill status={order.status} /></td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </section>
+      </QuestionCard>
     </div>
   )
 }
